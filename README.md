@@ -15,20 +15,6 @@ Desenvolvedor de software independente interessado em tecnologia, sistemas e int
 - **Estilo:** CSS Modules + CSS Variables
 - **Fontes:** Cormorant Garamond, Inter, IBM Plex Mono (local)
 
-## Como executar
-
-```bash
-npm install
-npm run dev
-```
-
-Build de produção:
-
-```bash
-npm run build
-npm run preview
-```
-
 ## Estrutura
 
 - `src/data/profile.ts` - Dados pessoais, contato, formação, trajetória
