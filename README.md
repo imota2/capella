@@ -1,8 +1,12 @@
 # CAPELLA — THE LOST ARCHIVE
 
-Portfólio pessoal de desenvolvimento de Miguel Mota apresentado como um arquivo digital recuperado.
+Portfólio pessoal de Miguel Mota apresentado como um arquivo digital recuperado.
 
 > NOT ALL WHO WANDER ARE LOST.
+
+## Quem sou
+
+Desenvolvedor de software independente interessado em tecnologia, sistemas e inteligência artificial. Exploro diferentes áreas da programação por meio de projetos próprios, experimentação e aprendizado contínuo.
 
 ## Tecnologias
 
@@ -27,7 +31,7 @@ npm run preview
 
 ## Estrutura
 
-- `src/data/profile.ts` - Dados pessoais, contato, formação
+- `src/data/profile.ts` - Dados pessoais, contato, formação, trajetória
 - `src/data/projects.ts` - Projetos (7 arquivos: FILE_001 a FILE_007)
 - `src/data/capabilities.ts` - Tecnologias registradas
 - `src/styles/` - Tokens de design e tipografia
@@ -43,7 +47,7 @@ npm run preview
 
 ## Notas
 
-- Design editorial minimalista, estilo soviético clandestino
+- Design editorial minimalista, estilo soviético clandestina
 - Mobile-first, sem rolagem horizontal
 - WCAG 2.2 AA compliance
 - Sem dependências pesadas (sem blur/particles/glitch)
