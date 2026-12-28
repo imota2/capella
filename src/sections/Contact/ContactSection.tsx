@@ -1,5 +1,4 @@
 import { ActionLink } from '../../components/ui/ActionLink'
-import { Emblem } from '../../components/ui/Emblem'
 import { Reveal } from '../../components/ui/Reveal'
 import { SectionHeading } from '../../components/ui/SectionHeading'
 import { profile } from '../../data/profile'
