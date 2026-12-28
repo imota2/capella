@@ -1,0 +1,9 @@
+.reveal {
+  /* Base reveal behavior lives in global.css (.reveal / .is-visible).
+     This hook class exists so Reveal can be styled locally if needed. */
+  will-change: opacity, transform;
+}
+
+:global(.is-visible).reveal {
+  will-change: auto;
+}

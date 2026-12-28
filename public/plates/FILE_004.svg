@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="t">
+<title id="t">CAPELLA Archive Plate 004 — ritual / GTK WebKit viewport</title>
+<style>.m{font-family:ui-monospace,Menlo,monospace}.l{fill:none;stroke:#C8B99B;stroke-opacity:.15;stroke-width:1}.l2{fill:none;stroke:#C8B99B;stroke-opacity:.35;stroke-width:1}</style>
+<rect width="1200" height="800" fill="#101010"/>
+<rect x="36" y="36" width="1128" height="728" class="l"/>
+<path d="M36 88h1128M36 712h1128" class="l"/>
+<g stroke="#C8B99B" stroke-opacity=".45"><path d="M26 36h20M36 26v20M1154 36h20M1164 26v20M26 764h20M36 754v20M1154 764h20M1164 754v20"/></g>
+<rect x="56" y="58" width="5" height="5" fill="#8F171D"/>
+<text class="m" x="72" y="65" font-size="14" letter-spacing="3" fill="#96908A">CAPELLA / ARCHIVE PLATE</text>
+<text class="m" x="1144" y="67" font-size="22" letter-spacing="4" fill="#C8B99B" text-anchor="end">FILE_004</text>
+<rect x="220" y="150" width="760" height="500" fill="#151414" fill-opacity=".45" stroke="#C8B99B" stroke-opacity=".28"/>
+<rect x="268" y="190" width="664" height="420" class="l2" stroke-opacity=".2"/>
+<rect x="316" y="230" width="568" height="340" class="l" stroke-opacity=".2"/>
+<rect x="364" y="270" width="472" height="260" class="l2" stroke-opacity=".26"/>
+<path class="l" d="M410 150v500M600 150v500M790 150v500M220 280h760M220 400h760M220 520h760"/>
+<path class="l2" d="M600 290v220M490 400h220"/>
+<circle cx="600" cy="400" r="38" class="l2"/>
+<circle cx="600" cy="400" r="14" class="l2" stroke-opacity=".25"/>
+<path d="M600 386v28M586 400h28" fill="none" stroke="#8F171D" stroke-width="2"/>
+<circle cx="600" cy="400" r="3" fill="#8F171D"/>
+<g class="l2"><path d="M220 174h22M220 174v22M980 174h-22M980 174v22M220 626h22M220 626v-22M980 626h-22M980 626v-22"/></g>
+<text class="m" x="220" y="686" font-size="14" letter-spacing="3" fill="#D8D4CE">GTK / WEBKIT</text>
+<text class="m" x="56" y="744" font-size="14" letter-spacing="2" fill="#96908A">59°56'N · 10°45'E / REF 004-D</text>
+<g transform="translate(1144 738)"><circle r="13" class="l2"/><circle r="6" class="l"/><path class="l" d="M-18 0h36M0-18v36"/></g>
+<text class="m" x="1118" y="743" font-size="15" letter-spacing="2" fill="#C8B99B" opacity=".8" text-anchor="end">РИТУАЛ</text>
+</svg>

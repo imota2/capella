@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <style>
+      .bg{fill:#090909}
+      .ring{fill:none;stroke:#8F171D;stroke-width:2}
+      .ring2{fill:none;stroke:#C8B99B;stroke-width:1.2;opacity:.75}
+      .c{fill:none;stroke:#C8B99B;stroke-width:1;opacity:.7}
+      .dot{fill:#8F171D}
+      .ray{stroke:#C8B99B;stroke-width:1;opacity:.55}
+    </style>
+  </defs>
+  <rect class="bg" width="64" height="64" rx="10"/>
+  <circle class="ring" cx="32" cy="32" r="22"/>
+  <circle class="ring2" cx="32" cy="32" r="16"/>
+  <circle class="c" cx="32" cy="32" r="5.5"/>
+  <circle class="dot" cx="32" cy="32" r="1.8"/>
+  <path class="ray" d="M32 10v6M32 48v6M10 32h6M48 32h6"/>
+  <path class="ray" d="M18.5 18.5l4.2 4.2M41.3 41.3l4.2 4.2M45.5 18.5l-4.2 4.2M22.7 41.3l-4.2 4.2"/>
+  <path class="c" d="M32 26.5l2.2 5.5 5.5 2.2-5.5 2.2-2.2 5.5-2.2-5.5-5.5-2.2 5.5-2.2z"/>
+</svg>

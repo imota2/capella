@@ -1,0 +1,42 @@
+.header {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-20);
+  margin-bottom: clamp(2rem, 5vw, 3.5rem);
+  max-width: 56rem;
+}
+
+.eyebrow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-16);
+  flex-wrap: wrap;
+  padding-bottom: var(--space-16);
+  border-bottom: 1px solid var(--line);
+}
+
+.fileRef {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  min-width: 0;
+}
+
+.marker {
+  width: 0.5rem;
+  height: 0.5rem;
+  background: var(--blood);
+  flex-shrink: 0;
+}
+
+.title {
+  max-width: 10em;
+}
+
+.description {
+  font-size: var(--text-sm);
+  line-height: 1.7;
+  color: var(--text);
+  max-width: 38rem;
+}

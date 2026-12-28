@@ -1,0 +1,25 @@
+.emblem {
+  display: block;
+  flex-shrink: 0;
+  aspect-ratio: 1 / 1;
+}
+
+.image {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  user-select: none;
+}
+
+.sm {
+  width: clamp(64px, 15vw, 100px);
+}
+
+.md {
+  width: clamp(120px, 32vw, 280px);
+}
+
+.lg {
+  width: clamp(180px, 46vw, 340px);
+}

@@ -1,0 +1,247 @@
+.section {
+  padding-top: var(--section-pad-y);
+  padding-bottom: var(--space-48);
+}
+
+.address {
+  font-style: normal;
+  margin-top: var(--space-48);
+}
+
+.emailBlock {
+  padding-bottom: var(--space-48);
+  border-bottom: 1px solid var(--line);
+}
+
+.emailLabel {
+  color: var(--text-secondary);
+  overflow-wrap: break-word;
+  word-break: normal;
+}
+
+.emailCall.emailCall {
+  --email-hit-x: var(--space-12);
+  display: inline-flex;
+  align-items: baseline;
+  width: fit-content;
+  max-width: calc(100% + (var(--email-hit-x) * 2));
+  min-height: 48px;
+  margin-top: var(--space-20);
+  margin-inline: calc(var(--email-hit-x) * -1);
+  padding: var(--space-8) var(--email-hit-x) var(--space-12);
+  border: none;
+  border-bottom: 1px solid var(--line-strong);
+  background: none;
+  font-family: var(--font-display);
+  font-size: clamp(1.625rem, 1.15rem + 3vw, 3.5rem);
+  font-weight: 400;
+  line-height: 1.15;
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--paper);
+  overflow-wrap: break-word;
+  word-break: normal;
+  transition: color var(--transition), border-color var(--transition), background var(--transition);
+}
+
+.emailCall > span:first-child {
+  min-width: 0;
+  overflow-wrap: break-word;
+  word-break: normal;
+}
+
+.emailCall.emailCall:hover,
+.emailCall.emailCall:focus-visible {
+  color: var(--text);
+  border-bottom-color: var(--blood);
+  background: var(--surface);
+}
+
+.emailCall.emailCall:active {
+  color: var(--paper-dim);
+  background: var(--surface-elevated);
+}
+
+.contactList {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  margin-top: var(--space-16);
+  border-bottom: 1px solid var(--line);
+}
+
+.contactList li {
+  min-width: 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.contactList li:last-child {
+  border-bottom: none;
+}
+
+.contactLink.contactLink {
+  --contact-hit-x: var(--space-12);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-16);
+  width: calc(100% + (var(--contact-hit-x) * 2));
+  max-width: none;
+  min-height: 72px;
+  margin-inline: calc(var(--contact-hit-x) * -1);
+  padding: var(--space-16) var(--contact-hit-x);
+  border: none;
+  background: none;
+  font-family: var(--font-body);
+  font-size: var(--text-base);
+  letter-spacing: normal;
+  text-transform: none;
+  color: var(--text);
+  transition: color var(--transition), background var(--transition);
+}
+
+.contactContent {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-4);
+  min-width: 0;
+  flex: 1;
+}
+
+.contactLink svg {
+  flex-shrink: 0;
+  color: var(--paper-dim);
+  transition: color var(--transition), transform var(--transition);
+}
+
+.contactLink:hover svg,
+.contactLink:focus-visible svg {
+  color: var(--paper);
+  transform: translate(2px, -2px);
+}
+
+.contactLink.contactLink:hover,
+.contactLink.contactLink:focus-visible {
+  background: var(--surface);
+}
+
+.contactLink.contactLink:active {
+  background: var(--surface-elevated);
+}
+
+.contactLabel {
+  grid-column: 1;
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+  overflow-wrap: break-word;
+  word-break: normal;
+}
+
+.contactValue {
+  grid-column: 1;
+  font-size: var(--text-md);
+  line-height: 1.45;
+  color: var(--paper);
+  overflow-wrap: break-word;
+  word-break: normal;
+}
+
+.closing {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: var(--space-24);
+  margin-top: var(--space-64);
+  padding-top: var(--space-32);
+  border-top: 1px solid var(--line);
+}
+
+.closingText {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+  min-width: 0;
+}
+
+.closingText :global(.meta) {
+  letter-spacing: 0.16em;
+}
+
+.seal {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  line-height: 1.7;
+  letter-spacing: 0.12em;
+  color: var(--paper-dim);
+  overflow-wrap: break-word;
+  word-break: normal;
+}
+
+.signature.signature {
+  width: 48px;
+  max-width: 100%;
+  flex-shrink: 0;
+  opacity: 0.82;
+}
+
+@media (min-width: 768px) {
+  .address {
+    margin-top: var(--space-64);
+  }
+
+  .emailBlock {
+    padding-bottom: var(--space-64);
+  }
+
+  .contactList {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    margin-top: var(--space-24);
+    border-bottom: none;
+  }
+
+  .contactList li {
+    padding-right: var(--space-32);
+  }
+
+  .contactList li:nth-child(even) {
+    border-left: 1px solid var(--line);
+    padding-left: var(--space-32);
+    padding-right: 0;
+  }
+
+  .contactList li:nth-child(even) .contactLink.contactLink {
+    margin-left: calc(var(--contact-hit-x) * -1);
+  }
+
+  .contactLink.contactLink {
+    min-height: 84px;
+  }
+
+  .contactValue {
+    font-size: var(--text-base);
+  }
+
+  .closing {
+    margin-top: var(--space-96);
+  }
+}
+
+@media (min-width: 1024px) {
+  .contactList li {
+    padding-right: var(--space-48);
+  }
+
+  .contactList li:nth-child(even) {
+    padding-left: var(--space-48);
+  }
+
+  .closing {
+    margin-top: var(--space-128);
+  }
+
+  .signature.signature {
+    width: 52px;
+  }
+}

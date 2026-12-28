@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="t">
+<title id="t">CAPELLA Archive Plate 003 — SEITA / Central Pessoal Digital</title>
+<style>.m{font-family:ui-monospace,Menlo,monospace}.l{fill:none;stroke:#C8B99B;stroke-opacity:.15;stroke-width:1}.l2{fill:none;stroke:#C8B99B;stroke-opacity:.35;stroke-width:1}</style>
+<rect width="1200" height="800" fill="#101010"/>
+<rect x="36" y="36" width="1128" height="728" class="l"/>
+<path d="M36 88h1128M36 712h1128" class="l"/>
+<g stroke="#C8B99B" stroke-opacity=".45"><path d="M26 36h20M36 26v20M1154 36h20M1164 26v20M26 764h20M36 754v20M1154 764h20M1164 754v20"/></g>
+<rect x="56" y="58" width="5" height="5" fill="#8F171D"/>
+<text class="m" x="72" y="65" font-size="14" letter-spacing="3" fill="#96908A">CAPELLA / ARCHIVE PLATE</text>
+<text class="m" x="1144" y="67" font-size="22" letter-spacing="4" fill="#C8B99B" text-anchor="end">FILE_003</text>
+<path class="l2" d="M600 150v500M580 150h40M580 650h40"/>
+<path class="l2" d="M440 223h110l50-23M440 370h110l50-50M440 548h110l50-108M760 218h-110l-50-18M720 370h-70l-50-50M760 553h-110l-50-113"/>
+<g fill="#151414" fill-opacity=".7" stroke="#C8B99B" stroke-opacity=".24">
+<rect x="150" y="175" width="290" height="96"/><rect x="190" y="315" width="250" height="110"/><rect x="150" y="505" width="290" height="86"/>
+<rect x="760" y="175" width="290" height="86"/><rect x="720" y="315" width="330" height="110"/><rect x="760" y="505" width="290" height="96"/>
+</g>
+<path class="l" d="M176 215h220M176 240h160M216 355h180M216 380h150M216 405h190M176 545h210M176 568h150M786 215h220M786 240h160M746 355h255M746 380h200M746 405h230M786 545h220M786 570h160"/>
+<g fill="#C8B99B" opacity=".4"><circle cx="176" cy="195" r="3"/><circle cx="216" cy="335" r="3"/><circle cx="176" cy="525" r="3"/><circle cx="786" cy="195" r="3"/><circle cx="746" cy="335" r="3"/><circle cx="786" cy="525" r="3"/></g>
+<g fill="#101010" stroke="#C8B99B" stroke-opacity=".55"><circle cx="600" cy="200" r="6"/><circle cx="600" cy="320" r="6"/><circle cx="600" cy="560" r="6"/></g>
+<circle cx="600" cy="440" r="18" fill="none" stroke="#8F171D" stroke-opacity=".55"/>
+<circle cx="600" cy="440" r="7" fill="#8F171D"/>
+<text class="m" x="150" y="686" font-size="14" letter-spacing="3" fill="#D8D4CE">CENTRAL / PESSOAL</text>
+<text class="m" x="56" y="744" font-size="14" letter-spacing="2" fill="#96908A">38°43'N · 09°08'W / REF 003-C</text>
+<g transform="translate(1144 738)"><circle r="13" class="l2"/><circle r="6" class="l"/><path class="l" d="M-18 0h36M0-18v36"/></g>
+<text class="m" x="1118" y="743" font-size="15" letter-spacing="2" fill="#C8B99B" opacity=".8" text-anchor="end">СЕЙТА</text>
+</svg>
