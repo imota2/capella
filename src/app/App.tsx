@@ -1,5 +1,4 @@
 import { SiteHeader } from '../components/layout/SiteHeader';
-import { SiteFooter } from '../components/layout/SiteFooter';
 import { HomeSection } from '../sections/Home/HomeSection';
 import { IdentitySection } from '../sections/Identity/IdentitySection';
 import { ProjectsSection } from '../sections/Projects/ProjectsSection';
@@ -17,7 +16,6 @@ export function App() {
         <CapabilitiesSection />
         <ContactSection />
       </main>
-      <SiteFooter />
     </>
   );
 }
