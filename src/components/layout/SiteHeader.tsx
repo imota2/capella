@@ -14,8 +14,6 @@ export function SiteHeader() {
 
   useEffect(() => {
     if (wasOpenRef.current && !menuOpen) {
-      // Only restore focus when the mobile toggle is actually visible (user action close).
-      // Avoid stealing focus to a hidden button when closed by breakpoint change.
       if (typeof window !== 'undefined' && window.matchMedia('(max-width: 767px)').matches) {
         menuButtonRef.current?.focus();
       }
@@ -23,7 +21,6 @@ export function SiteHeader() {
     wasOpenRef.current = menuOpen;
   }, [menuOpen]);
 
-  // Close the mobile drawer if viewport crosses to desktop.
   useEffect(() => {
     if (typeof window === 'undefined' || typeof window.matchMedia !== 'function') return;
     const mql = window.matchMedia('(min-width: 768px)');
@@ -32,15 +29,12 @@ export function SiteHeader() {
         setMenuOpen(false);
       }
     };
-    // Sync on mount in case menu is open at desktop size.
     handleChange(mql);
-
     const onChange = (event: MediaQueryListEvent) => handleChange(event);
     if (typeof mql.addEventListener === 'function') {
       mql.addEventListener('change', onChange);
       return () => mql.removeEventListener('change', onChange);
     }
-    // Safari < 14 fallback
     mql.addListener(onChange);
     return () => mql.removeListener(onChange);
   }, []);

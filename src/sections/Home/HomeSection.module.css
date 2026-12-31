@@ -1,11 +1,21 @@
 .section {
   position: relative;
   display: flex;
-  min-height: clamp(560px, 90svh, 920px);
-  padding-top: calc(var(--header-height) + clamp(2rem, 4vw, 3.5rem));
-  padding-bottom: clamp(2rem, 4vw, 3.5rem);
-  border-bottom: 1px solid var(--line-faint);
+  min-height: clamp(600px, 92svh, 100vh);
+  padding-top: calc(var(--header-height) + var(--space-48));
+  padding-bottom: var(--space-48);
   overflow-x: clip;
+}
+
+.haze {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  opacity: 0.35;
+  background:
+    radial-gradient(circle at 15% 20%, rgba(143, 23, 29, 0.10) 0%, transparent 35%),
+    radial-gradient(circle at 85% 75%, rgba(200, 185, 155, 0.06) 0%, transparent 35%);
+  pointer-events: none;
 }
 
 .inner {
@@ -14,22 +24,22 @@
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  gap: clamp(2rem, 5vw, 3.5rem);
+  gap: var(--space-80);
 }
 
 .topStrip {
   display: flex;
   flex-wrap: wrap;
   align-items: baseline;
-  gap: var(--space-4) var(--space-16);
-  padding-bottom: var(--space-12);
-  border-bottom: 1px solid var(--line-faint);
+  gap: var(--space-8) var(--space-24);
+  padding-bottom: var(--space-16);
+  border-bottom: 1px solid var(--rule-faint);
   font-family: var(--font-mono);
   font-size: var(--text-xs);
   line-height: 1.6;
-  letter-spacing: clamp(0.06em, 0.45vw, 0.1em);
+  letter-spacing: var(--tracking-archival);
   text-transform: uppercase;
-  color: var(--text-secondary);
+  color: var(--body-ink-muted);
   overflow-wrap: break-word;
 }
 
@@ -42,20 +52,48 @@
   display: grid;
   grid-template-columns: minmax(0, 1fr);
   align-items: center;
-  gap: clamp(2rem, 5vw, 3.5rem);
+  gap: clamp(3rem, 8vw, 6rem);
 }
 
 .identity {
   min-width: 0;
 }
 
+.wordmarkGroup {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-12);
+  margin-bottom: var(--space-24);
+}
+
+.fileRef {
+  font-family: var(--font-mono);
+  font-size: var(--text-tiny);
+  line-height: 1.4;
+  letter-spacing: var(--tracking-archival);
+  text-transform: uppercase;
+  color: var(--body-ink-faint);
+}
+
 .title {
-  font-size: clamp(2rem, 8vw, 4.5rem);
-  line-height: 0.92;
-  letter-spacing: -0.015em;
+  font-family: var(--font-display);
+  font-size: var(--text-hero);
+  line-height: 0.88;
+  letter-spacing: -0.02em;
+  font-weight: 400;
+  color: var(--aged-ivory);
+  text-transform: uppercase;
   overflow-wrap: break-word;
   word-break: normal;
-  animation: enter 700ms var(--ease-out) both;
+}
+
+.seal {
+  font-family: var(--font-display-cyrillic);
+  font-size: var(--text-xs);
+  line-height: 1;
+  letter-spacing: var(--tracking-cyrillic);
+  color: var(--muted-burgundy);
+  text-transform: uppercase;
 }
 
 .subtitle {
@@ -63,31 +101,29 @@
   font-family: var(--font-mono);
   font-size: var(--text-xs);
   line-height: 1.6;
-  letter-spacing: clamp(0.12em, 2.6vw, 0.28em);
+  letter-spacing: var(--tracking-archival);
   text-transform: uppercase;
-  color: var(--paper-dim);
+  color: var(--ivory-dim);
   overflow-wrap: break-word;
-  animation: enter 700ms var(--ease-out) 90ms both;
 }
 
 .presentation {
-  margin-top: clamp(1.25rem, 3vw, 2rem);
-  max-width: 32rem;
+  margin-top: clamp(1.5rem, 4vw, 3rem);
+  max-width: 34rem;
   font-size: var(--text-md);
-  line-height: 1.65;
-  color: var(--text);
-  animation: enter 700ms var(--ease-out) 180ms both;
+  line-height: var(--leading-relaxed);
+  color: var(--body-ink);
 }
 
 .signature {
-  margin-top: var(--space-16);
+  margin-top: var(--space-24);
   font-family: var(--font-mono);
   font-size: var(--text-xs);
   line-height: 1.6;
-  letter-spacing: 0.08em;
-  color: var(--text-secondary);
+  letter-spacing: var(--tracking-wide);
+  text-transform: uppercase;
+  color: var(--body-ink-muted);
   overflow-wrap: break-word;
-  animation: enter 700ms var(--ease-out) 240ms both;
 }
 
 .emblemWrap {
@@ -95,28 +131,67 @@
   flex-direction: column;
   align-items: center;
   justify-self: center;
-  gap: var(--space-20);
+  gap: var(--space-24);
   min-width: 0;
-  padding: var(--space-8);
-  animation: enter 900ms var(--ease-out) 140ms both;
+  padding: var(--space-16);
 }
 
 .emblem.emblem {
-  width: min(55vw, 200px);
+  width: min(60vw, 260px);
   max-width: 100%;
+  opacity: 0.92;
+  filter: grayscale(0.15) contrast(1.1);
 }
 
 .emblemCaption {
-  padding: var(--space-8) var(--space-12);
-  border: 1px solid var(--line-faint);
+  font-family: var(--font-mono);
+  font-size: var(--text-tiny);
+  line-height: 1.4;
+  letter-spacing: var(--tracking-archival);
+  text-transform: uppercase;
+  color: var(--body-ink-muted);
   text-align: center;
-  overflow-wrap: break-word;
+  padding: var(--space-8) var(--space-12);
+  border: 1px solid var(--rule-faint);
+  background: rgba(21, 20, 20, 0.4);
 }
 
-@keyframes enter {
+/* Entrance animation */
+.title {
+  animation: enter-wordmark 900ms var(--ease-smooth) both;
+}
+
+.subtitle {
+  animation: enter-subtitle 900ms var(--ease-smooth) 200ms both;
+}
+
+.presentation {
+  animation: enter-lead 900ms var(--ease-smooth) 400ms both;
+}
+
+.signature {
+  animation: enter-signature 900ms var(--ease-smooth) 600ms both;
+}
+
+.emblemWrap {
+  animation: enter-emblem 1000ms var(--ease-smooth) 300ms both;
+}
+
+@keyframes enter-wordmark {
   from {
     opacity: 0;
-    transform: translateY(8px);
+    transform: translateY(12px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes enter-subtitle {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
   }
   to {
     opacity: 1;
@@ -124,62 +199,95 @@
   }
 }
 
+@keyframes enter-lead {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes enter-signature {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes enter-emblem {
+  from {
+    opacity: 0;
+    transform: scale(0.92);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
 @media (min-width: 480px) and (max-width: 767px) {
   .inner {
-    gap: var(--space-40);
+    gap: var(--space-56);
   }
 
   .body {
-    gap: var(--space-48);
+    gap: var(--space-56);
   }
 
   .emblem.emblem {
-    width: min(56vw, 260px);
+    width: min(50vw, 220px);
   }
 }
 
 @media (min-width: 768px) {
   .section {
-    padding-top: calc(var(--header-height) + clamp(2.5rem, 4vw, 4rem));
-    padding-bottom: clamp(2.5rem, 4vw, 4rem);
+    padding-top: calc(var(--header-height) + var(--space-64));
+    padding-bottom: var(--space-64);
   }
 
   .topStrip {
-    gap: var(--space-8) var(--space-24);
+    gap: var(--space-16) var(--space-32);
   }
 
   .body {
-    grid-template-columns: minmax(0, 1.45fr) minmax(0, 0.75fr);
-    gap: clamp(2.5rem, 5vw, 4.5rem);
+    grid-template-columns: minmax(0, 1.4fr) minmax(0, 0.7fr);
+    gap: var(--space-96);
   }
 
   .emblemWrap {
     justify-self: end;
     align-items: flex-end;
-    padding: var(--space-16);
+    padding: var(--space-32);
   }
 
   .emblem.emblem {
-    width: min(32vw, 340px);
+    width: min(28vw, 340px);
+  }
+
+  .subtitle {
+    letter-spacing: var(--tracking-cyrillic);
   }
 }
 
 @media (min-width: 1024px) {
   .body {
-    grid-template-columns: minmax(0, 1.55fr) minmax(0, 0.65fr);
-    gap: var(--space-96);
+    grid-template-columns: minmax(0, 1.5fr) minmax(0, 0.65fr);
+    gap: var(--space-128);
   }
 
   .emblemWrap {
-    padding: var(--space-8);
+    padding: var(--space-16);
   }
 
   .emblem.emblem {
-    width: min(26vw, 300px);
-  }
-
-  .subtitle {
-    letter-spacing: clamp(0.24em, 2vw, 0.42em);
+    width: min(24vw, 300px);
   }
 
   .presentation {

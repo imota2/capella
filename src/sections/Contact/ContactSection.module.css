@@ -1,5 +1,5 @@
 .section {
-  padding-top: var(--section-pad-y);
+  padding-top: var(--section-pad-top);
   padding-bottom: var(--space-48);
 }
 
@@ -11,18 +11,18 @@
 .primaryContact,
 .emailBlock {
   padding-bottom: var(--space-48);
-  border-bottom: 1px solid var(--line);
+  border-bottom: 1px solid var(--rule);
 }
 
 .contactLabel,
 .emailLabel {
-  color: var(--text-secondary);
+  color: var(--body-ink-muted);
   overflow-wrap: break-word;
   word-break: normal;
 }
 
 .primaryCall,
-.emailCall.emailCall {
+.emailBlock .primaryCall {
   display: inline-flex;
   align-items: baseline;
   width: fit-content;
@@ -32,7 +32,7 @@
   margin-inline: calc(var(--space-12) * -1);
   padding: var(--space-8) var(--space-12) var(--space-12);
   border: none;
-  border-bottom: 1px solid var(--line-strong);
+  border-bottom: 1px solid var(--rule-strong);
   background: none;
   font-family: var(--font-display);
   font-size: clamp(1.625rem, 1.15rem + 3vw, 3.5rem);
@@ -40,29 +40,25 @@
   line-height: 1.15;
   letter-spacing: 0;
   text-transform: none;
-  color: var(--paper);
+  color: var(--aged-ivory);
   overflow-wrap: break-word;
   word-break: normal;
   transition: color var(--transition), border-color var(--transition), background var(--transition);
 }
 
-.primaryCall.primaryCall:hover,
-.primaryCall.primaryCall:focus-visible,
-.emailCall.emailCall:hover,
-.emailCall.emailCall:focus-visible {
-  color: var(--text);
-  border-bottom-color: var(--signal);
-  background: var(--surface);
+.primaryCall:hover,
+.primaryCall:focus-visible {
+  color: var(--body-ink);
+  border-bottom-color: var(--signal-red);
+  background: var(--charcoal-elevated);
 }
 
-.primaryCall.primaryCall:active,
-.emailCall.emailCall:active {
-  color: var(--paper-dim);
-  background: var(--surface-elevated);
+.primaryCall:active {
+  color: var(--ivory-dim);
+  background: var(--charcoal-bright);
 }
 
-.primaryCall > span:first-child,
-.emailCall > span:first-child {
+.primaryCall > span:first-child {
   min-width: 0;
   overflow-wrap: break-word;
   word-break: normal;
@@ -72,19 +68,19 @@
   display: grid;
   grid-template-columns: minmax(0, 1fr);
   margin-top: var(--space-16);
-  border-bottom: 1px solid var(--line);
+  border-bottom: 1px solid var(--rule);
 }
 
 .contactList li {
   min-width: 0;
-  border-bottom: 1px solid var(--line);
+  border-bottom: 1px solid var(--rule);
 }
 
 .contactList li:last-child {
   border-bottom: none;
 }
 
-.contactLink.contactLink {
+.contactLink {
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -100,28 +96,28 @@
   font-size: var(--text-base);
   letter-spacing: normal;
   text-transform: none;
-  color: var(--text);
+  color: var(--body-ink);
   transition: color var(--transition), background var(--transition);
 }
 
 .contactLink svg {
   flex-shrink: 0;
-  color: var(--paper-dim);
+  color: var(--ivory-dim);
   transition: color var(--transition);
 }
 
 .contactLink:hover svg,
 .contactLink:focus-visible svg {
-  color: var(--paper);
+  color: var(--aged-ivory);
 }
 
-.contactLink.contactLink:hover,
-.contactLink.contactLink:focus-visible {
-  background: var(--surface);
+.contactLink:hover,
+.contactLink:focus-visible {
+  background: var(--charcoal-elevated);
 }
 
-.contactLink.contactLink:active {
-  background: var(--surface-elevated);
+.contactLink:active {
+  background: var(--charcoal-bright);
 }
 
 .contactContent {
@@ -136,9 +132,9 @@
   grid-column: 1;
   font-family: var(--font-mono);
   font-size: var(--text-xs);
-  letter-spacing: 0.16em;
+  letter-spacing: var(--tracking-wide);
   text-transform: uppercase;
-  color: var(--text-secondary);
+  color: var(--body-ink-muted);
   overflow-wrap: break-word;
   word-break: normal;
 }
@@ -147,7 +143,7 @@
   grid-column: 1;
   font-size: var(--text-md);
   line-height: 1.45;
-  color: var(--paper);
+  color: var(--aged-ivory);
   overflow-wrap: break-word;
   word-break: normal;
 }
@@ -173,16 +169,16 @@
   }
 
   .contactList li:nth-child(even) {
-    border-left: 1px solid var(--line);
+    border-left: 1px solid var(--rule);
     padding-left: var(--space-32);
     padding-right: 0;
   }
 
-  .contactList li:nth-child(even) .contactLink.contactLink {
+  .contactList li:nth-child(even) .contactLink {
     margin-left: calc(var(--space-12) * -1);
   }
 
-  .contactLink.contactLink {
+  .contactLink {
     min-height: 84px;
   }
 

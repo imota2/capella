@@ -1,7 +1,7 @@
 .footer {
   padding: clamp(2rem, 6vw, 5rem) 0 calc(var(--space-32) + env(safe-area-inset-bottom, 0px));
-  border-top: 1px solid var(--line-faint);
-  background: var(--background);
+  border-top: 1px solid var(--rule-faint);
+  background: var(--archival-black);
 }
 
 .inner {
@@ -18,14 +18,15 @@
   gap: var(--space-16);
   margin-top: var(--space-32);
   padding-top: var(--space-20);
-  border-top: 1px solid var(--line-faint);
+  border-top: 1px solid var(--rule-faint);
 }
 
 .author {
   font-family: var(--font-mono);
   font-size: var(--text-xs);
-  letter-spacing: 0.08em;
-  color: var(--text-secondary);
+  letter-spacing: var(--tracking-wide);
+  text-transform: uppercase;
+  color: var(--body-ink-muted);
 }
 
 .links {
@@ -40,15 +41,15 @@
   min-height: 44px;
   font-family: var(--font-mono);
   font-size: var(--text-xs);
-  letter-spacing: 0.1em;
+  letter-spacing: var(--tracking-wide);
   text-transform: uppercase;
-  color: var(--text-secondary);
+  color: var(--body-ink-muted);
   transition: color var(--transition);
 }
 
 .link:hover,
 .link:focus-visible {
-  color: var(--paper);
+  color: var(--aged-ivory);
 }
 
 @media (min-width: 768px) {

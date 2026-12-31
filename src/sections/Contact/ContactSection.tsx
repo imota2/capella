@@ -1,13 +1,12 @@
-import { ActionLink } from '../../components/ui/ActionLink';
 import { SectionHeading } from '../../components/ui/SectionHeading';
 import { profile } from '../../data/profile';
 import styles from './ContactSection.module.css';
 
-const email = profile.contacts.find((contact) => contact.id === 'email');
-const whatsapp = profile.contacts.find((contact) => contact.id === 'whatsapp');
+const email = profile.contacts.find((contact) => contact.id === 'email')
+const whatsapp = profile.contacts.find((contact) => contact.id === 'whatsapp')
 const otherContacts = profile.contacts.filter(
   (contact) => contact.id !== 'email' && contact.id !== 'whatsapp'
-);
+)
 
 export function ContactSection() {
   return (
@@ -23,23 +22,21 @@ export function ContactSection() {
           {whatsapp && (
             <div className={styles.primaryContact}>
               <p className={`label ${styles.contactLabel}`}>COMUNICAÇÃO DIRETA / WHATSAPP</p>
-              <ActionLink
+              <a
                 href={whatsapp.href}
-                external={/^https?:\/\//i.test(whatsapp.href)}
-                variant="primary"
                 className={styles.primaryCall}
               >
                 {whatsapp.value}
-              </ActionLink>
+              </a>
             </div>
           )}
 
           {email && (
             <div className={styles.emailBlock}>
               <p className={`label ${styles.emailLabel}`}>CORRESPONDÊNCIA DIRETA / EMAIL</p>
-              <ActionLink href={email.href} variant="primary" className={styles.emailCall}>
+              <a href={email.href} className={styles.primaryCall}>
                 {email.value}
-              </ActionLink>
+              </a>
             </div>
           )}
 
@@ -47,17 +44,15 @@ export function ContactSection() {
             <ul className={styles.contactList}>
               {otherContacts.map((contact) => (
                 <li key={contact.id}>
-                  <ActionLink
+                  <a
                     href={contact.href}
-                    external={/^https?:\/\//i.test(contact.href)}
-                    variant="ghost"
                     className={styles.contactLink}
                   >
                     <span className={styles.contactContent}>
                       <span className={styles.contactLabel}>{contact.label}</span>
                       <span className={styles.contactValue}>{contact.value}</span>
                     </span>
-                  </ActionLink>
+                  </a>
                 </li>
               ))}
             </ul>

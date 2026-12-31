@@ -13,16 +13,16 @@
   gap: var(--space-16);
   flex-wrap: wrap;
   padding-bottom: var(--space-12);
-  border-bottom: 1px solid var(--line-faint);
+  border-bottom: 1px solid var(--rule-faint);
 }
 
 .label {
   font-family: var(--font-mono);
-  font-size: var(--text-xs);
-  line-height: 1.6;
-  letter-spacing: clamp(0.08em, 0.6vw, 0.16em);
+  font-size: var(--text-tiny);
+  line-height: 1.4;
+  letter-spacing: var(--tracking-archival);
   text-transform: uppercase;
-  color: var(--text-secondary);
+  color: var(--body-ink-muted);
 }
 
 .title {
@@ -32,6 +32,6 @@
 .description {
   font-size: var(--text-sm);
   line-height: 1.7;
-  color: var(--text);
+  color: var(--body-ink-muted);
   max-width: 38rem;
 }

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="t">
 <title id="t">CAPELLA Archive Plate 003 — SEITA</title>
-<style>.m{font-family:ui-monospace,Menlo,monospace}.s{font-family:Georgia,serif}.l{fill:none;stroke:#c8b99b;stroke-opacity:.15;stroke-width:1}.l2{fill:none;stroke:#c8b99b;stroke-opacity:.35;stroke-width:1}</style>
+<style>.m{font-family:ui-monospace,Menlo,monospace}.s{font-family:'Cormorant Garamond Variable',serif}.l{fill:none;stroke:#c8b99b;stroke-opacity:.15;stroke-width:1}.l2{fill:none;stroke:#c8b99b;stroke-opacity:.35;stroke-width:1}</style>
 <rect width="1200" height="800" fill="#101010"/>
 <rect x="36" y="36" width="1128" height="728" class="l"/>
 <path d="M36 88h1128M36 712h1128" class="l"/>
@@ -10,7 +10,7 @@
 <text class="m" x="1144" y="67" font-size="22" letter-spacing="4" fill="#c8b99b" text-anchor="end">FILE_003</text>
 <text class="s" x="150" y="180" font-size="20" letter-spacing="5" fill="#c8b99b" opacity=".85">SEITA / CENTRAL PESSOAL</text>
 <path class="l" d="M150 196h920" stroke-opacity=".08"/>
-<path d="M150 616M150 196Q400 196 400 420Q400 644 150 644Q-100 644 -100 420Q-100 196 150 196" fill="none" stroke="#c8b99b" stroke-opacity=".35"/>
+<path d="M600 140Q600 400 200 660Q-200 660 -200 140Q600 140 600 140" fill="none" stroke="#c8b99b" stroke-opacity=".25"/>
 <g fill="#151414" fill-opacity=".55" stroke="#c8b99b" stroke-opacity=".16"><rect x="200" y="280" width="280" height="90"/><rect x="520" y="390" width="320" height="70"/><rect x="200" y="520" width="340" height="80"/></g>
 <path d="M240 325Q400 325 400 375Q400 425 240 425M600 435Q720 435 720 485Q720 535 600 535" fill="none" stroke="#c02b33" stroke-width="2.5" stroke-linecap="round"/>
 <g fill="#101010" stroke="#c8b99b" stroke-opacity=".65"><circle cx="240" cy="425" r="5"/><circle cx="600" cy="535" r="5"/></g>

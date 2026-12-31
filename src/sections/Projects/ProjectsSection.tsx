@@ -1,4 +1,3 @@
-import { ActionLink } from '../../components/ui/ActionLink';
 import { FileTag } from '../../components/ui/FileTag';
 import { SectionHeading } from '../../components/ui/SectionHeading';
 import { PROJECTS, type ProjectRecord } from '../../data/projects';
@@ -8,11 +7,11 @@ type Variant = ProjectRecord['layout'];
 
 type Row =
   | { kind: 'single'; project: ProjectRecord; index: number }
-  | { kind: 'pair'; projects: [ProjectRecord, ProjectRecord]; indexes: [number, number] };
+  | { kind: 'pair'; projects: [ProjectRecord, ProjectRecord]; indexes: [number, number] }
 
-const rows: Row[] = [];
+const rows: Row[] = []
 PROJECTS.forEach((project, index) => {
-  const last = rows[rows.length - 1];
+  const last = rows[rows.length - 1]
   if (
     project.layout === 'compact' &&
     last?.kind === 'single' &&
@@ -22,26 +21,26 @@ PROJECTS.forEach((project, index) => {
       kind: 'pair',
       projects: [last.project, project],
       indexes: [last.index, index],
-    };
+    }
   } else {
-    rows.push({ kind: 'single', project, index });
+    rows.push({ kind: 'single', project, index })
   }
-});
+})
 
 function variantClass(variant: Variant): string {
-  if (variant === 'wide') return styles.wide;
-  if (variant === 'compact') return styles.compact;
-  return styles.standard;
+  if (variant === 'wide') return styles.wide
+  if (variant === 'compact') return styles.compact
+  return styles.standard
 }
 
 interface ProjectEntryProps {
-  project: ProjectRecord;
-  index: number;
-  variant: Variant;
+  project: ProjectRecord
+  index: number
+  variant: Variant
 }
 
 function ProjectEntry({ project, index, variant }: ProjectEntryProps) {
-  const hasLinks = Boolean(project.repository || project.demo);
+  const hasLinks = Boolean(project.repository || project.demo)
 
   return (
     <article
@@ -113,14 +112,24 @@ function ProjectEntry({ project, index, variant }: ProjectEntryProps) {
           {hasLinks ? (
             <div className={styles.links}>
               {project.repository && (
-                <ActionLink href={project.repository} external variant="ghost">
+                <a
+                  href={project.repository}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className={styles.actionLink}
+                >
                   Repositório
-                </ActionLink>
+                </a>
               )}
               {project.demo && (
-                <ActionLink href={project.demo} external variant="ghost">
+                <a
+                  href={project.demo}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className={styles.actionLink}
+                >
                   Demonstração
-                </ActionLink>
+                </a>
               )}
             </div>
           ) : (
@@ -129,7 +138,7 @@ function ProjectEntry({ project, index, variant }: ProjectEntryProps) {
         </div>
       </div>
     </article>
-  );
+  )
 }
 
 export function ProjectsSection() {
@@ -179,5 +188,3 @@ export function ProjectsSection() {
     </section>
   );
 }
-
-export default ProjectsSection;

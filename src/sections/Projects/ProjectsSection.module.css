@@ -1,21 +1,20 @@
 .section {
-  padding-top: var(--section-pad-y);
-  padding-bottom: var(--section-pad-y);
-  border-bottom: 1px solid var(--line);
+  padding-top: var(--section-pad-top);
+  padding-bottom: var(--section-pad-bottom);
+  border-bottom: 1px solid var(--rule-faint);
 }
 
-/* Documentary ledger — the single blood-red rule in this section */
 .ledger {
   margin-top: var(--space-48);
   padding-top: var(--space-16);
   padding-bottom: var(--space-20);
-  border-top: 2px solid var(--blood);
-  border-bottom: 1px solid var(--line);
+  border-top: 2px solid var(--signal-red);
+  border-bottom: 1px solid var(--rule-faint);
 }
 
 .ledgerTitle {
   margin-bottom: var(--space-12);
-  color: var(--paper-dim);
+  color: var(--body-ink-muted);
 }
 
 .ledgerList {
@@ -30,29 +29,29 @@
   justify-content: center;
   min-height: 44px;
   padding: var(--space-8) var(--space-12);
-  border: 1px solid var(--line);
+  border: 1px solid var(--rule);
   font-family: var(--font-mono);
   font-size: var(--text-xs);
-  letter-spacing: 0.12em;
-  color: var(--paper-dim);
+  letter-spacing: var(--tracking-wide);
+  color: var(--body-ink-muted);
   transition: border-color var(--transition), color var(--transition), background var(--transition);
 }
 
 .ledgerLink:hover,
 .ledgerLink:focus-visible {
-  border-color: var(--line-strong);
-  background: var(--surface);
-  color: var(--paper);
+  border-color: var(--rule-strong);
+  background: var(--charcoal-elevated);
+  color: var(--aged-ivory);
 }
 
 .ledgerLink:active {
-  background: var(--surface-elevated);
+  background: var(--charcoal-bright);
 }
 
 .records {
   display: flex;
   flex-direction: column;
-  gap: var(--space-24);
+  gap: var(--space-40);
   margin-top: var(--space-40);
 }
 
@@ -73,14 +72,14 @@
   gap: var(--space-24);
   padding-top: var(--space-40);
   padding-bottom: var(--space-40);
-  border-top: 1px solid var(--line);
+  border-top: 1px solid var(--rule-faint);
   min-width: 0;
 }
 
 .plateFigure {
   margin: 0;
-  border: 1px solid var(--line);
-  background: var(--surface);
+  border: 1px solid var(--rule);
+  background: var(--charcoal);
   overflow: clip;
   min-width: 0;
 }
@@ -94,10 +93,11 @@
 
 .plateCaption {
   padding: var(--space-8) var(--space-12);
-  border-top: 1px solid var(--line-faint);
-  letter-spacing: 0.14em;
+  border-top: 1px solid var(--rule-weak);
+  letter-spacing: var(--tracking-wide);
   overflow-wrap: break-word;
   word-break: normal;
+  color: var(--body-ink-muted);
 }
 
 .body {
@@ -123,21 +123,8 @@
   min-width: 0;
 }
 
-.head p {
-  display: inline-flex;
-  flex-wrap: wrap;
-  max-width: 100%;
-  min-width: 0;
-}
-
-.head p > span:last-child {
-  min-width: 0;
-  overflow-wrap: break-word;
-  word-break: normal;
-}
-
 .codename {
-  color: var(--text-secondary);
+  color: var(--body-ink-muted);
   overflow-wrap: break-word;
   word-break: normal;
 }
@@ -147,7 +134,7 @@
   font-size: clamp(1.75rem, 1.3rem + 2vw, 3rem);
   line-height: 1.04;
   font-weight: 400;
-  color: var(--paper);
+  color: var(--aged-ivory);
   overflow-wrap: break-word;
   word-break: normal;
 }
@@ -155,8 +142,8 @@
 .description {
   max-width: 38rem;
   font-size: var(--text-base);
-  line-height: 1.8;
-  color: var(--text-secondary);
+  line-height: var(--leading-relaxed);
+  color: var(--body-ink-muted);
   overflow-wrap: break-word;
   word-break: normal;
 }
@@ -166,7 +153,7 @@
   grid-template-columns: minmax(0, 1fr);
   gap: var(--space-24);
   padding-top: var(--space-16);
-  border-top: 1px solid var(--line-faint);
+  border-top: 1px solid var(--rule-weak);
 }
 
 .detailGroup {
@@ -175,7 +162,7 @@
 
 .detailLabel {
   margin-bottom: var(--space-8);
-  color: var(--text-secondary);
+  color: var(--body-ink-muted);
 }
 
 .features {
@@ -189,7 +176,7 @@
   padding-left: var(--space-16);
   font-size: var(--text-sm);
   line-height: 1.7;
-  color: var(--text);
+  color: var(--body-ink);
   overflow-wrap: break-word;
   word-break: normal;
 }
@@ -201,7 +188,7 @@
   left: 0;
   width: 8px;
   height: 1px;
-  background: var(--paper-dim);
+  background: var(--ivory-dim);
 }
 
 .techTags {
@@ -212,11 +199,11 @@
 
 .techTags li {
   padding: var(--space-4) var(--space-8);
-  border: 1px solid var(--line);
+  border: 1px solid var(--rule);
   font-family: var(--font-mono);
   font-size: var(--text-xs);
   letter-spacing: 0.04em;
-  color: var(--paper-dim);
+  color: var(--ivory-dim);
   overflow-wrap: anywhere;
 }
 
@@ -225,7 +212,7 @@
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: var(--space-16);
   padding-top: var(--space-16);
-  border-top: 1px solid var(--line-faint);
+  border-top: 1px solid var(--rule-weak);
 }
 
 .metaItem {
@@ -239,7 +226,7 @@
 .metaItem dd {
   font-size: var(--text-sm);
   line-height: 1.55;
-  color: var(--text);
+  color: var(--body-ink);
   overflow-wrap: break-word;
   word-break: normal;
 }
@@ -248,9 +235,9 @@
   padding-top: var(--space-8);
   font-family: var(--font-mono);
   font-size: var(--text-xs);
-  letter-spacing: 0.08em;
+  letter-spacing: var(--tracking-wide);
   text-transform: none;
-  color: var(--text-secondary);
+  color: var(--body-ink-muted);
   overflow-wrap: break-word;
   word-break: normal;
 }
@@ -260,6 +247,34 @@
   flex-wrap: wrap;
   gap: var(--space-12);
   min-height: 44px;
+}
+
+.actionLink {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-8);
+  min-height: 44px;
+  padding: var(--space-8) var(--space-12);
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  line-height: 1.2;
+  letter-spacing: var(--tracking-wide);
+  text-transform: uppercase;
+  color: var(--body-ink-muted);
+  border: 1px solid var(--rule);
+  background: transparent;
+  transition: border-color var(--transition), color var(--transition), background var(--transition);
+}
+
+.actionLink:hover,
+.actionLink:focus-visible {
+  border-color: var(--rule-strong);
+  color: var(--aged-ivory);
+  background: var(--charcoal-elevated);
+}
+
+.actionLink:active {
+  background: var(--charcoal-bright);
 }
 
 /* Compact records */
@@ -304,7 +319,7 @@
   }
 
   .records {
-    gap: var(--space-40);
+    gap: var(--space-56);
     margin-top: var(--space-64);
   }
 
@@ -346,7 +361,7 @@
 
   .wide .sideColumn {
     padding-left: var(--space-32);
-    border-left: 1px solid var(--line-faint);
+    border-left: 1px solid var(--rule-weak);
   }
 
   .compact {
@@ -363,7 +378,7 @@
   }
 
   .pairCell + .pairCell {
-    border-left: 1px solid var(--line);
+    border-left: 1px solid var(--rule-faint);
     padding-left: var(--space-32);
   }
 

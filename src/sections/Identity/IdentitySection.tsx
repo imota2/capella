@@ -16,11 +16,11 @@ const metadata = [
   { label: 'Idiomas', value: asText(profile.languages) },
   { label: 'Status', value: asText(profile.status) },
   { label: 'Arquivo', value: profile.documentMeta.archive },
-];
+]
 
-const trajectory = asList(profile.trajectory);
-const interests = asList(profile.interests);
-const focus = asList(profile.focus);
+const trajectory = asList(profile.trajectory)
+const interests = asList(profile.interests)
+const focus = asList(profile.focus)
 
 export function IdentitySection() {
   return (
@@ -34,14 +34,17 @@ export function IdentitySection() {
 
         <div className={styles.dossier}>
           <div className={styles.primary}>
-            <p className={`label ${styles.recordStamp}`}>
-              {profile.documentMeta.archive} / {profile.documentMeta.classification}
-            </p>
-            <h3 className={`display-title ${styles.name}`}>{profile.fullName}</h3>
-            <p className={styles.publicMark}>
-              {profile.publicName} <span aria-hidden="true">/</span> {profile.handle}
-            </p>
-            <p className={styles.role}>{profile.role}</p>
+            <div className={styles.recordBlock}>
+              <span className={styles.recordNumber}>001</span>
+              <p className={`label ${styles.recordStamp}`}>
+                {profile.documentMeta.archive} / {profile.documentMeta.classification}
+              </p>
+              <h3 className={`display-title ${styles.name}`}>{profile.fullName}</h3>
+              <p className={styles.publicMark}>
+                {profile.publicName} <span aria-hidden="true">/</span> {profile.handle}
+              </p>
+              <p className={styles.role}>{profile.role}</p>
+            </div>
 
             <ul className={styles.focusList} aria-label="Áreas de foco">
               {focus.map((item) => (
@@ -62,6 +65,7 @@ export function IdentitySection() {
           <div className={styles.aside}>
             <figure className={styles.portrait}>
               <div className={styles.portraitFrame}>
+                <span className={styles.tick} aria-hidden="true" />
                 <p className={styles.portraitText}>Fotografia do sujeito — não fornecida</p>
                 <p className={`label ${styles.portraitCode}`}>RETRATO / PENDENTE</p>
               </div>
@@ -70,21 +74,23 @@ export function IdentitySection() {
         </div>
 
         <blockquote className={styles.manifesto}>
+          <span className={styles.quoteMark}>“</span>
           <p>{profile.manifesto}</p>
         </blockquote>
 
-        <p className={`body-text ${styles.bio}`}>{profile.bio}</p>
+        <p className={`lead-text ${styles.bio}`}>{profile.bio}</p>
 
         <div className={styles.editorial}>
           <div className={styles.block}>
             <h3 className={styles.blockTitle}>Trajetória declarada</h3>
-            <ul className={styles.plainList}>
-              {trajectory.map((item) => (
+            <ol className={styles.plainList}>
+              {trajectory.map((item, index) => (
                 <li key={item}>
+                  <span className={styles.listNumber}>{index + 1}</span>
                   <span>{item}</span>
                 </li>
               ))}
-            </ul>
+            </ol>
           </div>
 
           <div className={styles.block}>

@@ -21,6 +21,7 @@ export function CapabilitiesSection() {
           {CAPABILITY_CATEGORIES.map((category) => (
             <li className={styles.category} key={category.title}>
               <div className={styles.categoryHead}>
+                <span className={styles.code}>{category.code}</span>
                 <h3 className={styles.categoryTitle}>{category.title}</h3>
               </div>
 

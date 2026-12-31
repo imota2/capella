@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="t">
 <title id="t">CAPELLA Archive Plate 002 — nervbot-painel</title>
-<style>.m{font-family:ui-monospace,Menlo,monospace}.s{font-family:Georgia,serif}.l{fill:none;stroke:#c8b99b;stroke-opacity:.15;stroke-width:1}.l2{fill:none;stroke:#c8b99b;stroke-opacity:.35;stroke-width:1}</style>
+<style>.m{font-family:ui-monospace,Menlo,monospace}.s{font-family:'Cormorant Garamond Variable',serif}.l{fill:none;stroke:#c8b99b;stroke-opacity:.15;stroke-width:1}.l2{fill:none;stroke:#c8b99b;stroke-opacity:.35;stroke-width:1}</style>
 <rect width="1200" height="800" fill="#101010"/>
 <rect x="36" y="36" width="1128" height="728" class="l"/>
 <path d="M36 88h1128M36 712h1128" class="l"/>
