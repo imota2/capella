@@ -1,19 +1,18 @@
-import { ActionLink } from '../../components/ui/ActionLink'
-import { FileTag } from '../../components/ui/FileTag'
-import { Reveal } from '../../components/ui/Reveal'
-import { SectionHeading } from '../../components/ui/SectionHeading'
-import { PROJECTS, type ProjectRecord } from '../../data/projects'
-import styles from './ProjectsSection.module.css'
+import { ActionLink } from '../../components/ui/ActionLink';
+import { FileTag } from '../../components/ui/FileTag';
+import { SectionHeading } from '../../components/ui/SectionHeading';
+import { PROJECTS, type ProjectRecord } from '../../data/projects';
+import styles from './ProjectsSection.module.css';
 
-type Variant = ProjectRecord['layout']
+type Variant = ProjectRecord['layout'];
 
 type Row =
   | { kind: 'single'; project: ProjectRecord; index: number }
-  | { kind: 'pair'; projects: [ProjectRecord, ProjectRecord]; indexes: [number, number] }
+  | { kind: 'pair'; projects: [ProjectRecord, ProjectRecord]; indexes: [number, number] };
 
-const rows: Row[] = []
+const rows: Row[] = [];
 PROJECTS.forEach((project, index) => {
-  const last = rows[rows.length - 1]
+  const last = rows[rows.length - 1];
   if (
     project.layout === 'compact' &&
     last?.kind === 'single' &&
@@ -23,26 +22,26 @@ PROJECTS.forEach((project, index) => {
       kind: 'pair',
       projects: [last.project, project],
       indexes: [last.index, index],
-    }
+    };
   } else {
-    rows.push({ kind: 'single', project, index })
+    rows.push({ kind: 'single', project, index });
   }
-})
+});
 
 function variantClass(variant: Variant): string {
-  if (variant === 'wide') return styles.wide
-  if (variant === 'compact') return styles.compact
-  return styles.standard
+  if (variant === 'wide') return styles.wide;
+  if (variant === 'compact') return styles.compact;
+  return styles.standard;
 }
 
 interface ProjectEntryProps {
-  project: ProjectRecord
-  index: number
-  variant: Variant
+  project: ProjectRecord;
+  index: number;
+  variant: Variant;
 }
 
 function ProjectEntry({ project, index, variant }: ProjectEntryProps) {
-  const hasLinks = Boolean(project.repository || project.demo)
+  const hasLinks = Boolean(project.repository || project.demo);
 
   return (
     <article
@@ -130,65 +129,56 @@ function ProjectEntry({ project, index, variant }: ProjectEntryProps) {
         </div>
       </div>
     </article>
-  )
+  );
 }
 
 export function ProjectsSection() {
   return (
     <section id="projects" className={styles.section}>
       <div className="container">
-        <Reveal>
-          <SectionHeading
-            code="RECOVERED FILES"
-            title="Projetos"
-            cyrillic="ВОССТАНОВЛЕННЫЕ ДЕЛА"
-            description="Registros recuperados do trabalho em andamento e concluído."
-          />
-        </Reveal>
+        <SectionHeading
+          code="RECOVERED FILES"
+          title="Projetos"
+          cyrillic="ВОССТАНОВЛЕННЫЕ ДЕЛА"
+          description="Registros recuperados do trabalho em andamento e concluído."
+        />
 
-        <Reveal delay={80}>
-          <nav className={styles.ledger} aria-label="Índice de registros recuperados">
-            <p className={`label ${styles.ledgerTitle}`}>ÍNDICE DE REGISTROS</p>
-            <ul className={styles.ledgerList}>
-              {PROJECTS.map((project) => (
-                <li key={project.id}>
-                  <a className={styles.ledgerLink} href={`#${project.id}`}>
-                    {project.id}
-                  </a>
-                </li>
-              ))}
-            </ul>
-          </nav>
-        </Reveal>
+        <nav className={styles.ledger} aria-label="Índice de registros recuperados">
+          <p className={`label ${styles.ledgerTitle}`}>ÍNDICE DE REGISTROS</p>
+          <ul className={styles.ledgerList}>
+            {PROJECTS.map((project) => (
+              <li key={project.id}>
+                <a className={styles.ledgerLink} href={`#${project.id}`}>
+                  {project.id}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </nav>
 
         <div className={styles.records}>
           {rows.map((row) =>
             row.kind === 'pair' ? (
               <div className={styles.pairRow} key={row.projects.map((p) => p.id).join('-')}>
-                {row.projects.map((project, position) => (
-                  <Reveal key={project.id} delay={position * 80} className={styles.pairCell}>
-                    <ProjectEntry
-                      project={project}
-                      index={row.indexes[position]}
-                      variant="compact"
-                    />
-                  </Reveal>
+                {row.projects.map((project) => (
+                  <div className={styles.pairCell} key={project.id}>
+                    <ProjectEntry project={project} index={row.indexes[0]} variant="compact" />
+                  </div>
                 ))}
               </div>
             ) : (
-              <Reveal key={row.project.id}>
-                <ProjectEntry
-                  project={row.project}
-                  index={row.index}
-                  variant={row.project.layout}
-                />
-              </Reveal>
+              <ProjectEntry
+                key={row.project.id}
+                project={row.project}
+                index={row.index}
+                variant={row.project.layout}
+              />
             ),
           )}
         </div>
       </div>
     </section>
-  )
+  );
 }
 
-export default ProjectsSection
+export default ProjectsSection;

@@ -131,17 +131,6 @@ table {
   scroll-margin-top: calc(var(--header-height) + 32px);
 }
 
-/* Reveal baseline (JS adds .is-visible) */
-.reveal {
-  opacity: 0;
-  transform: translateY(10px);
-  transition: opacity 560ms var(--ease-out), transform 560ms var(--ease-out);
-}
-.reveal.is-visible {
-  opacity: 1;
-  transform: translateY(0);
-}
-
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
@@ -153,9 +142,5 @@ table {
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
-  }
-  .reveal {
-    opacity: 1 !important;
-    transform: none !important;
   }
 }

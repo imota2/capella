@@ -11,10 +11,7 @@ export function SectionHeading({ code, title, cyrillic, description }: SectionHe
   return (
     <header className={styles.header}>
       <div className={styles.eyebrow}>
-        <p className={styles.fileRef}>
-          <span className={styles.marker} aria-hidden="true" />
-          <span className="label">{code}</span>
-        </p>
+        <p className="label">{code}</p>
         {cyrillic ? <span className="cyrillic-accent">{cyrillic}</span> : null}
       </div>
 

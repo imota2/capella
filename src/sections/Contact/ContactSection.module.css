@@ -8,27 +8,29 @@
   margin-top: var(--space-48);
 }
 
+.primaryContact,
 .emailBlock {
   padding-bottom: var(--space-48);
   border-bottom: 1px solid var(--line);
 }
 
+.contactLabel,
 .emailLabel {
   color: var(--text-secondary);
   overflow-wrap: break-word;
   word-break: normal;
 }
 
+.primaryCall,
 .emailCall.emailCall {
-  --email-hit-x: var(--space-12);
   display: inline-flex;
   align-items: baseline;
   width: fit-content;
-  max-width: calc(100% + (var(--email-hit-x) * 2));
+  max-width: calc(100% + (var(--space-12) * 2));
   min-height: 48px;
   margin-top: var(--space-20);
-  margin-inline: calc(var(--email-hit-x) * -1);
-  padding: var(--space-8) var(--email-hit-x) var(--space-12);
+  margin-inline: calc(var(--space-12) * -1);
+  padding: var(--space-8) var(--space-12) var(--space-12);
   border: none;
   border-bottom: 1px solid var(--line-strong);
   background: none;
@@ -44,22 +46,26 @@
   transition: color var(--transition), border-color var(--transition), background var(--transition);
 }
 
+.primaryCall.primaryCall:hover,
+.primaryCall.primaryCall:focus-visible,
+.emailCall.emailCall:hover,
+.emailCall.emailCall:focus-visible {
+  color: var(--text);
+  border-bottom-color: var(--signal);
+  background: var(--surface);
+}
+
+.primaryCall.primaryCall:active,
+.emailCall.emailCall:active {
+  color: var(--paper-dim);
+  background: var(--surface-elevated);
+}
+
+.primaryCall > span:first-child,
 .emailCall > span:first-child {
   min-width: 0;
   overflow-wrap: break-word;
   word-break: normal;
-}
-
-.emailCall.emailCall:hover,
-.emailCall.emailCall:focus-visible {
-  color: var(--text);
-  border-bottom-color: var(--blood);
-  background: var(--surface);
-}
-
-.emailCall.emailCall:active {
-  color: var(--paper-dim);
-  background: var(--surface-elevated);
 }
 
 .contactList {
@@ -79,16 +85,15 @@
 }
 
 .contactLink.contactLink {
-  --contact-hit-x: var(--space-12);
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: var(--space-16);
-  width: calc(100% + (var(--contact-hit-x) * 2));
+  width: calc(100% + (var(--space-12) * 2));
   max-width: none;
   min-height: 72px;
-  margin-inline: calc(var(--contact-hit-x) * -1);
-  padding: var(--space-16) var(--contact-hit-x);
+  margin-inline: calc(var(--space-12) * -1);
+  padding: var(--space-16) var(--space-12);
   border: none;
   background: none;
   font-family: var(--font-body);
@@ -97,14 +102,6 @@
   text-transform: none;
   color: var(--text);
   transition: color var(--transition), background var(--transition);
-}
-
-.contactContent {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr);
-  gap: var(--space-4);
-  min-width: 0;
-  flex: 1;
 }
 
 .contactLink svg {
@@ -128,6 +125,14 @@
   background: var(--surface-elevated);
 }
 
+.contactContent {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-4);
+  min-width: 0;
+  flex: 1;
+}
+
 .contactLabel {
   grid-column: 1;
   font-family: var(--font-mono);
@@ -148,49 +153,12 @@
   word-break: normal;
 }
 
-.closing {
-  display: flex;
-  align-items: flex-end;
-  justify-content: space-between;
-  gap: var(--space-24);
-  margin-top: var(--space-64);
-  padding-top: var(--space-32);
-  border-top: 1px solid var(--line);
-}
-
-.closingText {
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-8);
-  min-width: 0;
-}
-
-.closingText :global(.meta) {
-  letter-spacing: 0.16em;
-}
-
-.seal {
-  font-family: var(--font-mono);
-  font-size: var(--text-xs);
-  line-height: 1.7;
-  letter-spacing: 0.12em;
-  color: var(--paper-dim);
-  overflow-wrap: break-word;
-  word-break: normal;
-}
-
-.signature.signature {
-  width: 48px;
-  max-width: 100%;
-  flex-shrink: 0;
-  opacity: 0.82;
-}
-
 @media (min-width: 768px) {
   .address {
     margin-top: var(--space-64);
   }
 
+  .primaryContact,
   .emailBlock {
     padding-bottom: var(--space-64);
   }
@@ -212,7 +180,7 @@
   }
 
   .contactList li:nth-child(even) .contactLink.contactLink {
-    margin-left: calc(var(--contact-hit-x) * -1);
+    margin-left: calc(var(--space-12) * -1);
   }
 
   .contactLink.contactLink {
@@ -221,10 +189,6 @@
 
   .contactValue {
     font-size: var(--text-base);
-  }
-
-  .closing {
-    margin-top: var(--space-96);
   }
 }
 
@@ -235,13 +199,5 @@
 
   .contactList li:nth-child(even) {
     padding-left: var(--space-48);
-  }
-
-  .closing {
-    margin-top: var(--space-128);
-  }
-
-  .signature.signature {
-    width: 52px;
   }
 }

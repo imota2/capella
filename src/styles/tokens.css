@@ -8,6 +8,9 @@
   --blood: #8f171d;
   --blood-dark: #541a1d;
   --blood-muted: rgba(143, 23, 29, 0.18);
+  /* Non-text signal (1px rules, dots): 3.45:1 on #090909, visible on small screens.
+     Never used for body text. */
+  --signal: #c02b33;
 
   --paper: #c8b99b;
   --paper-dim: rgba(200, 185, 155, 0.72);

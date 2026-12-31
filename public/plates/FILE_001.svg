@@ -1,30 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="t">
-<title id="t">CAPELLA Archive Plate 001 — Asuka / SEELE Protocol</title>
-<style>.m{font-family:ui-monospace,Menlo,monospace}.s{font-family:Georgia,serif}.l{fill:none;stroke:#C8B99B;stroke-opacity:.15;stroke-width:1}.l2{fill:none;stroke:#C8B99B;stroke-opacity:.35;stroke-width:1}</style>
+<title id="t">CAPELLA Archive Plate 001 — Asuka // SEELE Protocol</title>
+<style>.m{font-family:ui-monospace,Menlo,monospace}.s{font-family:Georgia,serif}.l{fill:none;stroke:#c8b99b;stroke-opacity:.15;stroke-width:1}.l2{fill:none;stroke:#c8b99b;stroke-opacity:.35;stroke-width:1}</style>
 <rect width="1200" height="800" fill="#101010"/>
 <rect x="36" y="36" width="1128" height="728" class="l"/>
 <path d="M36 88h1128M36 712h1128" class="l"/>
-<g stroke="#C8B99B" stroke-opacity=".45"><path d="M26 36h20M36 26v20M1154 36h20M1164 26v20M26 764h20M36 754v20M1154 764h20M1164 754v20"/></g>
-<rect x="56" y="58" width="5" height="5" fill="#8F171D"/>
+<g stroke="#c8b99b" stroke-opacity=".45"><path d="M26 36h20M36 26v20M1154 36h20M1164 26v20M26 764h20M36 754v20M1154 764h20M1164 754v20"/></g>
+<rect x="56" y="58" width="5" height="5" fill="#c02b33"/>
 <text class="m" x="72" y="65" font-size="14" letter-spacing="3" fill="#96908A">CAPELLA / ARCHIVE PLATE</text>
-<text class="m" x="1144" y="67" font-size="22" letter-spacing="4" fill="#C8B99B" text-anchor="end">FILE_001</text>
-<g class="l2">
-<circle cx="600" cy="400" r="220" stroke-opacity=".22"/>
-<circle cx="600" cy="400" r="184"/>
-<circle cx="600" cy="400" r="140" stroke-opacity=".18"/>
-<circle cx="600" cy="400" r="92" stroke-opacity=".3"/>
-<circle cx="600" cy="400" r="44" stroke-opacity=".2"/>
-</g>
-<path class="l" d="M600 180v440M380 400h440M444 244l312 312M756 244L444 556"/>
-<path class="l2" d="M820 400L798 400M812.5 456.9L800.9 453.8M790.5 510L780.1 504M755.6 555.6L740 540M710 590.5L704 580.1M656.9 612.5L653.8 600.9M600 620L600 598M543.1 612.5L546.2 600.9M490 590.5L496 580.1M444.4 555.6L460 540M409.5 510L419.9 504M387.5 456.9L399.1 453.8M380 400L402 400M387.5 343.1L399.1 346.2M409.5 290L419.9 296M444.4 244.4L460 260M490 209.5L496 219.9M543.1 187.5L546.2 199.1M600 180L600 202M656.9 187.5L653.8 199.1M710 209.5L704 219.9M755.6 244.4L740 260M790.5 290L780.1 296M812.5 343.1L800.9 346.2"/>
-<path class="l2" stroke-opacity=".3" d="M600 308l10 82 82 10-82 10-10 82-10-82-82-10 82-10zM600 356l7 37 37 7-37 7-7 37-7-37-37-7 37-7z"/>
-<g fill="#101010" stroke="#C8B99B" stroke-opacity=".55"><circle cx="784" cy="400" r="5"/><circle cx="730.1" cy="530.1" r="5"/><circle cx="600" cy="584" r="5"/><circle cx="469.9" cy="530.1" r="5"/><circle cx="416" cy="400" r="5"/><circle cx="469.9" cy="269.9" r="5"/><circle cx="600" cy="216" r="5"/><circle cx="730.1" cy="269.9" r="5"/></g>
-<path d="M300 620L900 180" fill="none" stroke="#8F171D" stroke-width="2" stroke-opacity=".9"/>
-<circle cx="900" cy="180" r="5" fill="#8F171D"/><circle cx="300" cy="620" r="4" class="l2" stroke="#8F171D" stroke-opacity=".8"/>
-<path class="l2" d="M130 556h130l210-26M880 256h-60l-90 14"/>
-<text class="m" x="130" y="544" font-size="14" letter-spacing="2" fill="#D8D4CE">NODE / RELAY</text>
-<text class="m" x="880" y="244" font-size="14" letter-spacing="2" fill="#D8D4CE">AI // LOCAL</text>
-<text class="m" x="56" y="744" font-size="14" letter-spacing="2" fill="#96908A">55°45'N · 37°37'E / REF 001-A</text>
+<text class="m" x="1144" y="67" font-size="22" letter-spacing="4" fill="#c8b99b" text-anchor="end">FILE_001</text>
+<text class="s" x="150" y="180" font-size="20" letter-spacing="5" fill="#c8b99b" opacity=".85">ASUKA // SEELE</text>
+<path class="l" d="M150 196h180M200 150v460M400 150v460M600 150v460M800 150v460M1000 150v460M140 240h920M140 400h920M140 560h920" stroke-opacity=".08"/>
+<g fill="#151414" fill-opacity=".55" stroke="#c8b99b" stroke-opacity=".16"><rect x="210" y="225" width="110" height="70"/><rect x="430" y="535" width="130" height="80"/><rect x="770" y="205" width="120" height="70"/><rect x="890" y="520" width="100" height="60"/></g>
+<path d="M150 600Q400 600 550 300Q700 0 1050 200" fill="none" stroke="#c02b33" stroke-width="2.5" stroke-linecap="round"/>
+<g fill="#101010" stroke="#c8b99b" stroke-opacity=".65"><circle cx="150" cy="600" r="5"/><circle cx="550" cy="300" r="5"/><circle cx="1050" cy="200" r="5"/></g>
+<g class="m" font-size="14" fill="#96908A" opacity=".7"><text x="136" y="636">01</text><text x="536" y="264">02</text><text x="1036" y="164">03</text></g>
+<text class="m" x="150" y="686" font-size="14" letter-spacing="3" fill="#d8d4ce">PROTOCOLO / NÓ</text>
+<text class="m" x="56" y="744" font-size="14" letter-spacing="2" fill="#96908a">REGISTRO 001-A</text>
 <g transform="translate(1144 738)"><circle r="13" class="l2"/><circle r="6" class="l"/><path class="l" d="M-18 0h36M0-18v36"/></g>
-<text class="m" x="1118" y="743" font-size="15" letter-spacing="2" fill="#C8B99B" opacity=".8" text-anchor="end">ПРОТОКОЛ</text>
+<text class="m" x="1118" y="743" font-size="15" letter-spacing="2" fill="#c8b99b" opacity=".8" text-anchor="end">FILE_001</text>
 </svg>

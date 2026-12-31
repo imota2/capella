@@ -1,5 +1,4 @@
 import { profile } from '../../data/profile';
-import { Emblem } from '../ui/Emblem';
 import styles from './SiteFooter.module.css';
 
 export function SiteFooter() {
@@ -10,28 +9,16 @@ export function SiteFooter() {
   return (
     <footer className={styles.footer}>
       <div className={`container ${styles.inner}`}>
-        {/* Main phrase - centered */}
-        <div className={styles.phraseBlock}>
-          <h1 className={styles.phrase}>NOT ALL WHO WANDER ARE LOST.</h1>
-          <p className={styles.transmission}>
-            FINAL TRANSMISSION <span className={styles.separator}>/</span> CAPELLA
+        <p className={styles.phrase}>NOT ALL WHO WANDER ARE LOST.</p>
+        <p className={styles.transmission}>
+          FINAL TRANSMISSION <span className={styles.separator}>/</span> CAPELLA
+        </p>
+
+        <div className={styles.colophon}>
+          <p className={styles.author}>
+            {profile.fullName} <span aria-hidden="true">·</span> © {year}
           </p>
-        </div>
-
-        {/* Divider line */}
-        <div className={styles.divider} />
-
-        {/* Lower area - single row */}
-        <div className={styles.lowerArea}>
-          {/* Left: Emblem and brand */}
-          <div className={styles.leftGroup}>
-            <Emblem size="sm" decorative className={styles.emblem} />
-            <p className={styles.title}>CAPELLA</p>
-            <p className={styles.subtitle}>THE LOST ARCHIVE</p>
-          </div>
-
-          {/* Center: Links */}
-          <nav className={styles.links} aria-label="Contato">
+          <nav className={styles.links} aria-label="Contato final">
             {github ? (
               <a
                 className={styles.link}
@@ -42,18 +29,8 @@ export function SiteFooter() {
                 GitHub
               </a>
             ) : null}
-            {email ? (
-              <a className={styles.link} href={email.href} target="_blank" rel="noopener noreferrer">
-                Email
-              </a>
-            ) : null}
+            {email ? <a className={styles.link} href={email.href}>Email</a> : null}
           </nav>
-
-          {/* Right: Author info */}
-          <div className={styles.authorInfo}>
-            <p className={styles.author}>{profile.fullName}</p>
-            <p className={styles.copy}>© {year}</p>
-          </div>
         </div>
       </div>
     </footer>

@@ -1,36 +1,50 @@
-import { ActionLink } from '../../components/ui/ActionLink'
-import { Reveal } from '../../components/ui/Reveal'
-import { SectionHeading } from '../../components/ui/SectionHeading'
-import { profile } from '../../data/profile'
-import styles from './ContactSection.module.css'
+import { ActionLink } from '../../components/ui/ActionLink';
+import { SectionHeading } from '../../components/ui/SectionHeading';
+import { profile } from '../../data/profile';
+import styles from './ContactSection.module.css';
 
-const email = profile.contacts.find((contact) => contact.id === 'email')
-const otherContacts = profile.contacts.filter((contact) => contact.id !== 'email')
+const email = profile.contacts.find((contact) => contact.id === 'email');
+const whatsapp = profile.contacts.find((contact) => contact.id === 'whatsapp');
+const otherContacts = profile.contacts.filter(
+  (contact) => contact.id !== 'email' && contact.id !== 'whatsapp'
+);
 
 export function ContactSection() {
   return (
     <section id="contact" className={styles.section}>
       <div className="container">
-        <Reveal>
-          <SectionHeading
-            code="EXTERNAL CONNECTION"
-            title="Contato"
-            cyrillic="ВНЕШНЯЯ СВЯЗЬ"
-            description="Canais diretos para comunicação."
-          />
-        </Reveal>
+        <SectionHeading
+          code="EXTERNAL CONNECTION"
+          title="Contato"
+          cyrillic="ВНЕШНЯЯ СВЯЗЬ"
+          description="Canais diretos para comunicação."
+        />
 
         <address className={styles.address}>
+          {whatsapp && (
+            <div className={styles.primaryContact}>
+              <p className={`label ${styles.contactLabel}`}>COMUNICAÇÃO DIRETA / WHATSAPP</p>
+              <ActionLink
+                href={whatsapp.href}
+                external={/^https?:\/\//i.test(whatsapp.href)}
+                variant="primary"
+                className={styles.primaryCall}
+              >
+                {whatsapp.value}
+              </ActionLink>
+            </div>
+          )}
+
           {email && (
-            <Reveal delay={80} className={styles.emailBlock}>
+            <div className={styles.emailBlock}>
               <p className={`label ${styles.emailLabel}`}>CORRESPONDÊNCIA DIRETA / EMAIL</p>
               <ActionLink href={email.href} variant="primary" className={styles.emailCall}>
                 {email.value}
               </ActionLink>
-            </Reveal>
+            </div>
           )}
 
-          <Reveal delay={140}>
+          {otherContacts.length > 0 && (
             <ul className={styles.contactList}>
               {otherContacts.map((contact) => (
                 <li key={contact.id}>
@@ -48,13 +62,9 @@ export function ContactSection() {
                 </li>
               ))}
             </ul>
-          </Reveal>
+          )}
         </address>
-
-        
       </div>
     </section>
-  )
+  );
 }
-
-export default ContactSection
