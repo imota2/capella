@@ -10,6 +10,7 @@ function asList(value: string | readonly string[]): string[] {
 function asText(value: string | readonly string[]): string {
   return asList(value).join(' / ');
 }
+
 const metadata = [
   { label: 'Localização', value: asText(profile.location) },
   { label: 'Idiomas', value: asText(profile.languages) },
@@ -35,8 +36,8 @@ export function IdentitySection() {
         </div>
 
         <SectionHeading
-          code="SUBJECT RECORD"
-          title="Perfil"
+          code="01 / PERFIL"
+          title="Identidade"
           description="Registro documental do sujeito."
         />
 

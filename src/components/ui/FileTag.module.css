@@ -6,23 +6,23 @@
   font-family: var(--font-mono);
   font-size: var(--text-xs);
   line-height: 1.4;
-  letter-spacing: clamp(0.06em, 0.45vw, 0.14em);
+  letter-spacing: var(--tracking-wide);
   text-transform: uppercase;
-  color: var(--text-secondary);
+  color: var(--neutral-gray);
 }
 
 .code {
-  color: var(--paper-dim);
+  color: var(--ivory-dim);
   white-space: nowrap;
 }
 
 .status {
-  color: var(--text-secondary);
+  color: var(--neutral-gray);
   min-width: 0;
 }
 
 .status::before {
   content: '/';
   margin-right: 0.625rem;
-  color: rgba(200, 185, 155, 0.28);
+  color: rgba(232, 226, 214, 0.28);
 }

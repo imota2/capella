@@ -2,6 +2,14 @@ import { useEffect, useRef } from 'react';
 import { NAV_ITEMS } from '../../data/navigation';
 import styles from './MobileMenu.module.css';
 
+const INDEX_LABELS: Record<string, { code: string; label: string }> = {
+  home: { code: '00', label: 'ENTRADA' },
+  identity: { code: '01', label: 'PERFIL' },
+  projects: { code: '02', label: 'ARQUIVO' },
+  capabilities: { code: '03', label: 'EXPERIÊNCIA' },
+  contact: { code: '04', label: 'ÚLTIMA PÁGINA' },
+};
+
 interface MobileMenuProps {
   open: boolean;
   activeId: string;
@@ -12,7 +20,6 @@ export function MobileMenu({ open, activeId, onClose }: MobileMenuProps) {
   const closeRef = useRef<HTMLButtonElement | null>(null);
   const panelRef = useRef<HTMLDivElement | null>(null);
   const rootRef = useRef<HTMLDivElement | null>(null);
-  // Keep latest onClose without making the main effect depend on its identity.
   const onCloseRef = useRef(onClose);
   useEffect(() => {
     onCloseRef.current = onClose;
@@ -24,8 +31,6 @@ export function MobileMenu({ open, activeId, onClose }: MobileMenuProps) {
     document.body.style.overflow = 'hidden';
     closeRef.current?.focus();
 
-    // Isolate background content while the modal is open: walk the ancestor chain
-    // from the menu root up to <body> and mark every off-path sibling inert/hidden.
     const menuRoot = rootRef.current;
     const restored: Array<{
       el: HTMLElement;
@@ -58,7 +63,6 @@ export function MobileMenu({ open, activeId, onClose }: MobileMenuProps) {
         onCloseRef.current();
         return;
       }
-
       if (event.key !== 'Tab') return;
       const root = panelRef.current;
       if (!root) return;
@@ -72,13 +76,11 @@ export function MobileMenu({ open, activeId, onClose }: MobileMenuProps) {
       const last = focusable[focusable.length - 1];
       const active = document.activeElement as HTMLElement | null;
 
-      // If focus escaped to body/header, pull it back into the panel.
       if (!active || !root.contains(active)) {
         event.preventDefault();
         (event.shiftKey ? last : first).focus();
         return;
       }
-
       if (event.shiftKey && active === first) {
         event.preventDefault();
         last.focus();
@@ -139,6 +141,7 @@ export function MobileMenu({ open, activeId, onClose }: MobileMenuProps) {
             <ol className={styles.list}>
               {NAV_ITEMS.map((item) => {
                 const isActive = activeId === item.id;
+                const index = INDEX_LABELS[item.id];
                 return (
                   <li key={item.id}>
                     <a
@@ -150,7 +153,9 @@ export function MobileMenu({ open, activeId, onClose }: MobileMenuProps) {
                       tabIndex={open ? 0 : -1}
                       onClick={() => onCloseRef.current()}
                     >
-                      <span className={styles.labelText}>{item.label}</span>
+                      <span className={styles.indexCode}>{index.code}</span>
+                      <span className={styles.indexName}>{index.label}</span>
+                      <span className={styles.sectionLabel}>{item.label}</span>
                       <span className={styles.rule} aria-hidden="true" />
                     </a>
                   </li>
@@ -160,7 +165,7 @@ export function MobileMenu({ open, activeId, onClose }: MobileMenuProps) {
           </nav>
 
           <div className={styles.bottom}>
-            <p className="meta">CAPELLA / THE LOST ARCHIVE</p>
+            <p className="meta">CAPELLA / THE FORGOTTEN ARCHIVE</p>
             <p className={styles.bottomNote}>Registro pessoal · arquivo recuperado</p>
           </div>
         </div>

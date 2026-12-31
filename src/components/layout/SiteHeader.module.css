@@ -60,7 +60,7 @@
   line-height: 1.3;
   letter-spacing: var(--tracking-archival);
   text-transform: uppercase;
-  color: var(--archival-gray);
+  color: var(--neutral-gray);
   white-space: nowrap;
 }
 
@@ -84,7 +84,7 @@
   font-size: var(--text-xs);
   letter-spacing: var(--tracking-wide);
   text-transform: uppercase;
-  color: var(--archival-gray);
+  color: var(--neutral-gray);
   position: relative;
   transition: color var(--transition);
 }
@@ -114,16 +114,25 @@
   transform: scaleX(1);
 }
 
-.indexLabel {
+.indexCode {
+  font-family: var(--font-mono);
   font-size: var(--text-tiny);
   color: var(--ivory-dim);
   display: block;
   margin-bottom: 0.1rem;
 }
 
-.sectionLabel {
+.indexName {
   font-size: var(--text-xs);
-  color: inherit;
+  color: var(--aged-ivory);
+  font-weight: 500;
+  display: block;
+  margin-bottom: 0.1rem;
+}
+
+.sectionLabel {
+  font-size: var(--text-tiny);
+  color: var(--neutral-gray);
   display: block;
 }
 
@@ -141,7 +150,7 @@
   min-width: 44px;
   min-height: 44px;
   padding: var(--space-8) 0 var(--space-8) var(--space-4);
-  color: var(--archival-gray);
+  color: var(--neutral-gray);
 }
 
 .menuButton:hover {
@@ -183,7 +192,6 @@
     display: block;
     margin-inline: auto;
   }
-
   .menuButton {
     display: none;
   }

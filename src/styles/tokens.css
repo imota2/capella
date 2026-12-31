@@ -1,29 +1,29 @@
 :root {
   /* =========================================================================
-     PALETTE — CAPELLA 2.0 / THE FORGOTTEN ARCHIVE
-     Abandoned Russian archival institution, rediscovered
+     CAPELLA 2.0 — THE FORGOTTEN ARCHIVE
+     Abandoned Russian archival institution, rediscovered as digital portfolio
      ========================================================================= */
 
-  /* Backgrounds — deep archival black / charcoal */
+  /* Backgrounds */
   --archival-black: #080808;
-  --charcoal: #111111;
-  --charcoal-elevated: #1a1a1a;
-  --charcoal-bright: #242424;
+  --charcoal: #121212;
+  --charcoal-elevated: #1c1c1c;
+  --charcoal-bright: #262626;
 
-  /* Foregrounds — aged ivory / archival gray */
-  --aged-ivory: #E8E2D6;
+  /* Foregrounds — aged ivory is the paper of the archive */
+  --aged-ivory: #e8e2d6;
   --ivory-dim: rgba(232, 226, 214, 0.55);
   --ivory-faint: rgba(232, 226, 214, 0.10);
   --ivory-weak: rgba(232, 226, 214, 0.04);
 
-  --archival-gray: #77736E;
-  --archival-gray-dim: rgba(119, 115, 110, 0.5);
+  --neutral-gray: #77736e;
+  --neutral-gray-dim: rgba(119, 115, 110, 0.45);
 
-  /* Accents — muted burgundy / institutional red (accent only) */
-  --muted-burgundy: #54252D;
+  /* Accents — restrained, never dominant */
+  --muted-burgundy: #54252d;
   --burgundy-faint: rgba(84, 37, 45, 0.15);
-  --institutional-red: #8F252B;
-  --signal-red-faint: rgba(143, 37, 43, 0.10);
+  --institutional-red: #8f252b;
+  --signal-red-faint: rgba(143, 37, 43, 0.08);
 
   /* Borders & rules — subtle archival lines */
   --rule-faint: rgba(232, 226, 214, 0.06);
@@ -32,7 +32,7 @@
   --rule-burgundy: rgba(84, 37, 45, 0.35);
 
   /* =========================================================================
-     TYPOGRAPHY — Editorial serif / Modern sans / Technical mono
+     TYPOGRAPHY
      ========================================================================= */
 
   --font-display: 'Cormorant Garamond Variable', 'Cormorant Garamond', serif;
@@ -65,7 +65,7 @@
   --tracking-monumental: -0.04em;
 
   /* =========================================================================
-     SPACING — deliberate, not uniform
+     SPACING — deliberate, non-uniform
      ========================================================================= */
 
   --space-4: 0.25rem;
@@ -106,7 +106,7 @@
   --transition-slower: 1000ms var(--ease-cinematic);
 
   /* Focus */
-  --focus: #E8E2D6;
+  --focus: #e8e2d6;
 
   @media (min-width: 768px) {
     :root {

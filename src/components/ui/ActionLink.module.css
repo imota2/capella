@@ -7,7 +7,7 @@
   font-family: var(--font-mono);
   font-size: var(--text-xs);
   line-height: 1.2;
-  letter-spacing: clamp(0.06em, 0.45vw, 0.14em);
+  letter-spacing: var(--tracking-wide);
   text-transform: uppercase;
   border: 1px solid transparent;
   transition:
@@ -19,7 +19,7 @@
 }
 
 .link:hover {
-  color: var(--paper);
+  color: var(--aged-ivory);
 }
 
 .link:active {
@@ -27,26 +27,26 @@
 }
 
 .primary {
-  color: var(--paper);
-  border-color: rgba(192, 43, 51, 0.72);
-  background: rgba(192, 43, 51, 0.06);
+  color: var(--aged-ivory);
+  border-color: rgba(143, 37, 43, 0.72);
+  background: rgba(143, 37, 43, 0.06);
 }
 
 .primary:hover {
-  background: rgba(192, 43, 51, 0.12);
-  border-color: var(--signal);
+  background: rgba(143, 37, 43, 0.12);
+  border-color: var(--institutional-red);
 }
 
 .ghost {
-  color: var(--text-secondary);
-  border-color: var(--line-strong);
+  color: var(--neutral-gray);
+  border-color: var(--rule-strong);
   background: transparent;
 }
 
 .ghost:hover {
-  color: var(--paper);
-  border-color: rgba(200, 185, 155, 0.5);
-  background: rgba(200, 185, 155, 0.03);
+  color: var(--aged-ivory);
+  border-color: rgba(232, 226, 214, 0.5);
+  background: rgba(232, 226, 214, 0.03);
 }
 
 .label {

@@ -32,7 +32,7 @@
   line-height: 1.4;
   letter-spacing: var(--tracking-archival);
   text-transform: uppercase;
-  color: var(--archival-gray);
+  color: var(--neutral-gray);
 }
 
 /* ---- Document identifier (FILE_00X) ---- */
@@ -63,7 +63,7 @@
 .small-text {
   font-size: var(--text-sm);
   line-height: var(--leading-normal);
-  color: var(--archival-gray);
+  color: var(--neutral-gray);
 }
 
 /* ---- Meta / annotation ---- */
@@ -73,7 +73,7 @@
   line-height: 1.6;
   letter-spacing: var(--tracking-wide);
   text-transform: uppercase;
-  color: var(--archival-gray-dim);
+  color: var(--neutral-gray-dim);
 }
 
 .annotation {
@@ -92,7 +92,7 @@
   line-height: 1.4;
   letter-spacing: var(--tracking-wide);
   text-transform: uppercase;
-  color: var(--archival-gray);
+  color: var(--neutral-gray);
 }
 
 /* ---- Link text ---- */
@@ -102,5 +102,5 @@
   line-height: 1.4;
   letter-spacing: var(--tracking-wide);
   text-transform: uppercase;
-  color: var(--archival-gray);
+  color: var(--neutral-gray);
 }
