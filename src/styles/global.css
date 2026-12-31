@@ -123,7 +123,7 @@ table {
   background: var(--charcoal);
 }
 ::-webkit-scrollbar-thumb {
-  background: var(--archival-gray);
+  background: var(--neutral-gray);
   border: 2px solid var(--charcoal);
 }
 ::-webkit-scrollbar-thumb:hover {

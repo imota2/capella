@@ -33,7 +33,7 @@
   line-height: 1.4;
   letter-spacing: var(--tracking-archival);
   text-transform: uppercase;
-  color: var(--archival-gray);
+  color: var(--neutral-gray);
 }
 
 .ledger {
@@ -46,7 +46,7 @@
 
 .ledgerTitle {
   margin-bottom: var(--space-12);
-  color: var(--archival-gray-dim);
+  color: var(--neutral-gray-dim);
 }
 
 .ledgerList {
@@ -65,7 +65,7 @@
   font-family: var(--font-mono);
   font-size: var(--text-xs);
   letter-spacing: var(--tracking-wide);
-  color: var(--archival-gray);
+  color: var(--neutral-gray);
   transition: border-color var(--transition), color var(--transition), background var(--transition);
 }
 
@@ -97,7 +97,6 @@
   min-width: 0;
 }
 
-/* Shared record base */
 .record {
   position: relative;
   display: grid;
@@ -131,7 +130,7 @@
   letter-spacing: var(--tracking-wide);
   overflow-wrap: break-word;
   word-break: normal;
-  color: var(--archival-gray-dim);
+  color: var(--neutral-gray-dim);
 }
 
 .body {
@@ -246,7 +245,7 @@
 
 .detailLabel {
   margin-bottom: var(--space-8);
-  color: var(--archival-gray-dim);
+  color: var(--neutral-gray-dim);
 }
 
 .features {
@@ -321,7 +320,7 @@
   font-size: var(--text-xs);
   letter-spacing: var(--tracking-wide);
   text-transform: none;
-  color: var(--archival-gray-dim);
+  color: var(--neutral-gray-dim);
   overflow-wrap: break-word;
   word-break: normal;
 }
@@ -344,7 +343,7 @@
   line-height: 1.2;
   letter-spacing: var(--tracking-wide);
   text-transform: uppercase;
-  color: var(--archival-gray);
+  color: var(--neutral-gray);
   border: 1px solid var(--rule);
   background: transparent;
   transition: border-color var(--transition), color var(--transition), background var(--transition);
@@ -361,7 +360,6 @@
   background: var(--charcoal-bright);
 }
 
-/* Compact records */
 .compact {
   row-gap: var(--space-20);
   padding-top: var(--space-32);

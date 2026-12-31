@@ -22,7 +22,7 @@
   line-height: 1.4;
   letter-spacing: var(--tracking-archival);
   text-transform: uppercase;
-  color: var(--archival-gray-dim);
+  color: var(--neutral-gray-dim);
 }
 
 .title {
@@ -32,6 +32,6 @@
 .description {
   font-size: var(--text-sm);
   line-height: 1.7;
-  color: var(--archival-gray-dim);
+  color: var(--neutral-gray-dim);
   max-width: 38rem;
 }

@@ -6,12 +6,12 @@ import styles from './SiteHeader.module.css';
 
 const SECTION_IDS = NAV_ITEMS.map((item) => item.id);
 
-const INDEX_LABELS: Record<string, string> = {
-  home: '00 / ENTRADA',
-  identity: '01 / PERFIL',
-  projects: '02 / ARQUIVO',
-  capabilities: '03 / EXPERIÊNCIA',
-  contact: '04 / CONTATO',
+const INDEX_LABELS: Record<string, { code: string; label: string }> = {
+  home: { code: '00', label: 'ENTRADA' },
+  identity: { code: '01', label: 'PERFIL' },
+  projects: { code: '02', label: 'ARQUIVO' },
+  capabilities: { code: '03', label: 'EXPERIÊNCIA' },
+  contact: { code: '04', label: 'ÚLTIMA PÁGINA' },
 };
 
 export function SiteHeader() {
@@ -33,9 +33,7 @@ export function SiteHeader() {
     if (typeof window === 'undefined' || typeof window.matchMedia !== 'function') return;
     const mql = window.matchMedia('(min-width: 768px)');
     const handleChange = (event: MediaQueryListEvent | MediaQueryList) => {
-      if (event.matches) {
-        setMenuOpen(false);
-      }
+      if (event.matches) setMenuOpen(false);
     };
     handleChange(mql);
     const onChange = (event: MediaQueryListEvent) => handleChange(event);
@@ -66,6 +64,7 @@ export function SiteHeader() {
             <ul className={styles.desktopList}>
               {NAV_ITEMS.map((item) => {
                 const isActive = item.id === activeId;
+                const index = INDEX_LABELS[item.id];
                 return (
                   <li key={item.id}>
                     <a
@@ -75,7 +74,8 @@ export function SiteHeader() {
                         .join(' ')}
                       aria-current={isActive ? 'location' : undefined}
                     >
-                      <span className={styles.indexLabel}>{INDEX_LABELS[item.id]}</span>
+                      <span className={styles.indexCode}>{index.code}</span>
+                      <span className={styles.indexName}>{index.label}</span>
                       <span className={styles.sectionLabel}>{item.label}</span>
                     </a>
                   </li>

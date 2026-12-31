@@ -60,7 +60,7 @@
   line-height: 1.4;
   letter-spacing: var(--tracking-archival);
   text-transform: uppercase;
-  color: var(--archival-gray);
+  color: var(--neutral-gray);
 }
 
 .wordmarkBlock {
@@ -130,7 +130,7 @@
   line-height: 1.6;
   letter-spacing: var(--tracking-wide);
   text-transform: uppercase;
-  color: var(--archival-gray-dim);
+  color: var(--neutral-gray-dim);
 }
 
 .emblemBlock {
@@ -154,7 +154,7 @@
   line-height: 1.4;
   letter-spacing: var(--tracking-archival);
   text-transform: uppercase;
-  color: var(--archival-gray);
+  color: var(--neutral-gray);
 }
 
 .entryHint {
@@ -177,7 +177,7 @@
   font-size: var(--text-xs);
   letter-spacing: var(--tracking-wide);
   text-transform: uppercase;
-  color: var(--archival-gray);
+  color: var(--neutral-gray);
 }
 
 @keyframes fadeInWordmark {

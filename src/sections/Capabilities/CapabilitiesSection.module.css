@@ -33,7 +33,7 @@
   line-height: 1.4;
   letter-spacing: var(--tracking-archival);
   text-transform: uppercase;
-  color: var(--archival-gray);
+  color: var(--neutral-gray);
 }
 
 .note {
@@ -44,7 +44,7 @@
   font-family: var(--font-mono);
   font-size: var(--text-xs);
   line-height: 1.85;
-  color: var(--archival-gray-dim);
+  color: var(--neutral-gray-dim);
   overflow-wrap: break-word;
   word-break: normal;
 }
@@ -126,7 +126,7 @@
   max-width: 38rem;
   font-size: var(--text-sm);
   line-height: 1.75;
-  color: var(--archival-gray-dim);
+  color: var(--neutral-gray-dim);
   overflow-wrap: break-word;
 }
 
