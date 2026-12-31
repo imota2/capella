@@ -21,7 +21,7 @@
   right: 0;
   z-index: 70;
   height: var(--header-height);
-  background: rgba(9, 9, 9, 0.92);
+  background: rgba(8, 8, 8, 0.92);
   border-bottom: 1px solid var(--rule-faint);
 }
 
@@ -38,7 +38,7 @@
   display: inline-flex;
   flex-direction: column;
   justify-content: center;
-  gap: 0.15rem;
+  gap: 0.1rem;
   min-width: 0;
   min-height: 44px;
   text-decoration: none;
@@ -49,7 +49,7 @@
   font-family: var(--font-display);
   font-size: clamp(1.5rem, 4vw, 2rem);
   line-height: 0.9;
-  letter-spacing: -0.02em;
+  letter-spacing: var(--tracking-monumental);
   color: var(--aged-ivory);
   max-width: 100%;
 }
@@ -60,7 +60,7 @@
   line-height: 1.3;
   letter-spacing: var(--tracking-archival);
   text-transform: uppercase;
-  color: var(--body-ink-muted);
+  color: var(--archival-gray);
   white-space: nowrap;
 }
 
@@ -71,19 +71,20 @@
 .desktopList {
   display: flex;
   align-items: center;
-  gap: clamp(1.5rem, 3vw, 2.5rem);
+  gap: clamp(2rem, 4vw, 4rem);
 }
 
 .desktopLink {
   display: inline-flex;
-  align-items: baseline;
+  flex-direction: column;
+  align-items: flex-start;
   min-height: 44px;
   padding: var(--space-8) 0;
   font-family: var(--font-mono);
   font-size: var(--text-xs);
   letter-spacing: var(--tracking-wide);
   text-transform: uppercase;
-  color: var(--body-ink-muted);
+  color: var(--archival-gray);
   position: relative;
   transition: color var(--transition);
 }
@@ -99,10 +100,10 @@
   bottom: 0;
   width: 100%;
   height: 1px;
-  background: var(--signal-red);
+  background: var(--institutional-red);
   transform: scaleX(0);
   transform-origin: left;
-  transition: transform var(--transition);
+  transition: transform var(--transition-slow);
 }
 
 .desktopLinkActive {
@@ -111,6 +112,19 @@
 
 .desktopLinkActive::after {
   transform: scaleX(1);
+}
+
+.indexLabel {
+  font-size: var(--text-tiny);
+  color: var(--ivory-dim);
+  display: block;
+  margin-bottom: 0.1rem;
+}
+
+.sectionLabel {
+  font-size: var(--text-xs);
+  color: inherit;
+  display: block;
 }
 
 .controls {
@@ -127,7 +141,7 @@
   min-width: 44px;
   min-height: 44px;
   padding: var(--space-8) 0 var(--space-8) var(--space-4);
-  color: var(--body-ink-muted);
+  color: var(--archival-gray);
 }
 
 .menuButton:hover {
@@ -177,6 +191,6 @@
 
 @media (min-width: 1100px) {
   .desktopList {
-    gap: 2rem;
+    gap: 3rem;
   }
 }

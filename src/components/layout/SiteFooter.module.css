@@ -1,5 +1,5 @@
 .footer {
-  padding: clamp(2rem, 6vw, 5rem) 0 calc(var(--space-32) + env(safe-area-inset-bottom, 0px));
+  padding: clamp(4rem, 10vw, 12rem) 0 calc(var(--space-64) + env(safe-area-inset-bottom, 0px));
   border-top: 1px solid var(--rule-faint);
   background: var(--archival-black);
 }
@@ -7,56 +7,169 @@
 .inner {
   display: flex;
   flex-direction: column;
-  align-items: flex-start;
-  gap: var(--space-16);
+  gap: var(--space-64);
 }
 
-.colophon {
-  width: 100%;
+.documentBlock {
   display: flex;
-  flex-direction: column;
+  align-items: baseline;
   gap: var(--space-16);
-  margin-top: var(--space-32);
-  padding-top: var(--space-20);
-  border-top: 1px solid var(--rule-faint);
 }
 
-.author {
+.documentRef {
   font-family: var(--font-mono);
   font-size: var(--text-xs);
   letter-spacing: var(--tracking-wide);
   text-transform: uppercase;
-  color: var(--body-ink-muted);
+  color: var(--archival-gray);
 }
 
-.links {
+.documentSeal {
+  font-family: var(--font-display);
+  font-size: var(--text-xs);
+  line-height: 1;
+  letter-spacing: var(--tracking-monumental);
+  color: var(--muted-burgundy);
+  text-transform: uppercase;
+}
+
+.contactBlock {
   display: flex;
-  align-items: center;
+  flex-direction: column;
   gap: var(--space-24);
 }
 
-.link {
-  display: inline-flex;
-  align-items: center;
-  min-height: 44px;
+.contactTitle {
+  font-family: var(--font-display);
+  font-size: var(--text-monumental);
+  line-height: var(--leading-tight);
+  letter-spacing: var(--tracking-monumental);
+  font-weight: 400;
+  color: var(--aged-ivory);
+  text-transform: uppercase;
+}
+
+.contactSubtitle {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  line-height: 1.6;
+  letter-spacing: var(--tracking-archival);
+  text-transform: uppercase;
+  color: var(--archival-gray-dim);
+  max-width: 40rem;
+}
+
+.contactItems {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-20);
+}
+
+.contactItem {
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-16);
+}
+
+.contactLabel {
+  font-family: var(--font-mono);
+  font-size: var(--text-tiny);
+  line-height: 1.4;
+  letter-spacing: var(--tracking-archival);
+  text-transform: uppercase;
+  color: var(--archival-gray);
+  min-width: 14rem;
+  flex-shrink: 0;
+}
+
+.contactValue {
+  font-family: var(--font-display);
+  font-size: var(--text-lg);
+  line-height: 1.2;
+  color: var(--aged-ivory);
+}
+
+.colophon {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-16);
+  padding-top: var(--space-32);
+  border-top: 1px solid var(--rule-faint);
+}
+
+.colophonLine {
   font-family: var(--font-mono);
   font-size: var(--text-xs);
   letter-spacing: var(--tracking-wide);
   text-transform: uppercase;
-  color: var(--body-ink-muted);
-  transition: color var(--transition);
+  color: var(--archival-gray-dim);
 }
 
-.link:hover,
-.link:focus-visible {
+.colophonPhrase {
+  font-family: var(--font-display);
+  font-size: var(--text-xl);
+  line-height: var(--leading-tight);
+  letter-spacing: var(--tracking-tight);
+  font-weight: 400;
   color: var(--aged-ivory);
+  text-transform: uppercase;
+}
+
+.ruleBlock {
+  display: flex;
+  align-items: center;
+  gap: var(--space-16);
+  padding-top: var(--space-32);
+  border-top: 1px solid var(--rule-faint);
+  justify-content: center;
+}
+
+.ruleMark {
+  display: block;
+  width: 100%;
+  max-width: 6rem;
+  height: 1px;
+  background: var(--rule);
+  flex-shrink: 1;
+}
+
+.archiveMark {
+  font-family: var(--font-mono);
+  font-size: var(--text-tiny);
+  letter-spacing: var(--tracking-archival);
+  text-transform: uppercase;
+  color: var(--archival-gray);
+  flex-shrink: 0;
 }
 
 @media (min-width: 768px) {
+  .inner {
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: space-between;
+  }
+
+  .contactBlock {
+    max-width: 48rem;
+  }
+
   .colophon {
     flex-direction: row;
-    align-items: center;
     justify-content: space-between;
-    margin-top: var(--space-48);
+    align-items: baseline;
+    padding-top: 0;
+    border-top: none;
+    border-left: 1px solid var(--rule-faint);
+    padding-left: var(--space-32);
+    margin-top: 0;
+  }
+
+  .ruleBlock {
+    padding-top: 0;
+    border-top: none;
+    border-left: 1px solid var(--rule-faint);
+    padding-left: var(--space-32);
+    margin-top: 0;
+    justify-content: flex-end;
   }
 }

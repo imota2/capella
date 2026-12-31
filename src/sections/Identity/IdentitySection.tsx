@@ -3,14 +3,13 @@ import { profile } from '../../data/profile';
 import styles from './IdentitySection.module.css';
 
 function asList(value: string | readonly string[]): string[] {
-  if (Array.isArray(value)) return value.map((entry) => String(entry));
+  if (Array.isArray(value)) return value.map((item) => String(item));
   return [String(value)];
 }
 
 function asText(value: string | readonly string[]): string {
   return asList(value).join(' / ');
 }
-
 const metadata = [
   { label: 'Localização', value: asText(profile.location) },
   { label: 'Idiomas', value: asText(profile.languages) },
@@ -24,11 +23,20 @@ const focus = asList(profile.focus)
 
 export function IdentitySection() {
   return (
-    <section id="identity" className={styles.section}>
-      <div className="container">
+    <section id="identity" className={styles.section} aria-label="Perfil — Identidade">
+      <div className={styles.grain} aria-hidden="true" />
+
+      <div className={`container ${styles.inner}`}>
+        <div className={styles.documentHeader}>
+          <span className={styles.archiveCode}>FILE_001</span>
+          <span className={styles.classification}>
+            {profile.documentMeta.archive} / {profile.documentMeta.classification}
+          </span>
+        </div>
+
         <SectionHeading
           code="SUBJECT RECORD"
-          title="Identidade"
+          title="Perfil"
           description="Registro documental do sujeito."
         />
 
@@ -39,11 +47,14 @@ export function IdentitySection() {
               <p className={`label ${styles.recordStamp}`}>
                 {profile.documentMeta.archive} / {profile.documentMeta.classification}
               </p>
-              <h3 className={`display-title ${styles.name}`}>{profile.fullName}</h3>
+              <h2 className={styles.name}>{profile.fullName}</h2>
               <p className={styles.publicMark}>
                 {profile.publicName} <span aria-hidden="true">/</span> {profile.handle}
               </p>
               <p className={styles.role}>{profile.role}</p>
+              <p className={styles.manifesto}>
+                <span className={styles.quoteMark}>“</span>{profile.manifesto}
+              </p>
             </div>
 
             <ul className={styles.focusList} aria-label="Áreas de foco">
@@ -63,55 +74,43 @@ export function IdentitySection() {
           </div>
 
           <div className={styles.aside}>
-            <figure className={styles.portrait}>
-              <div className={styles.portraitFrame}>
-                <span className={styles.tick} aria-hidden="true" />
-                <p className={styles.portraitText}>Fotografia do sujeito — não fornecida</p>
-                <p className={`label ${styles.portraitCode}`}>RETRATO / PENDENTE</p>
-              </div>
-            </figure>
+            <div className={styles.bioBlock}>
+              <p className={styles.bioLead}>Sobre</p>
+              <p className={styles.bioText}>{profile.bio}</p>
+            </div>
+
+            <div className={styles.interestsBlock}>
+              <h3 className={styles.blockTitle}>Ambiente &amp; interesses</h3>
+              <ul className={styles.tags}>
+                {interests.map((item) => (
+                  <li key={item}>{item}</li>
+                ))}
+              </ul>
+            </div>
           </div>
         </div>
 
-        <blockquote className={styles.manifesto}>
-          <span className={styles.quoteMark}>“</span>
-          <p>{profile.manifesto}</p>
-        </blockquote>
+        <div className={styles.trajectoryBlock}>
+          <h3 className={styles.blockTitle}>Trajetória declarada</h3>
+          <ol className={styles.trajectoryList}>
+            {trajectory.map((item, index) => (
+              <li key={item}>
+                <span className={styles.listNumber}>{index + 1}</span>
+                <span>{item}</span>
+              </li>
+            ))}
+          </ol>
+        </div>
 
-        <p className={`lead-text ${styles.bio}`}>{profile.bio}</p>
-
-        <div className={styles.editorial}>
-          <div className={styles.block}>
-            <h3 className={styles.blockTitle}>Trajetória declarada</h3>
-            <ol className={styles.plainList}>
-              {trajectory.map((item, index) => (
-                <li key={item}>
-                  <span className={styles.listNumber}>{index + 1}</span>
-                  <span>{item}</span>
-                </li>
-              ))}
-            </ol>
-          </div>
-
-          <div className={styles.block}>
-            <h3 className={styles.blockTitle}>Formação declarada</h3>
-            <ul className={styles.plainList}>
-              {profile.formation.map((item) => (
-                <li key={item.title}>
-                  <span className={styles.formationTitle}>{item.title}</span>
-                </li>
-              ))}
-            </ul>
-          </div>
-
-          <div className={styles.interestsBlock}>
-            <h3 className={styles.blockTitle}>Ambiente &amp; interesses</h3>
-            <ul className={styles.tags}>
-              {interests.map((item) => (
-                <li key={item}>{item}</li>
-              ))}
-            </ul>
-          </div>
+        <div className={styles.formationBlock}>
+          <h3 className={styles.blockTitle}>Formação declarada</h3>
+          <ul className={styles.formationList}>
+            {profile.formation.map((item) => (
+              <li key={item.title}>
+                <span className={styles.formationTitle}>{item.title}</span>
+              </li>
+            ))}
+          </ul>
         </div>
       </div>
     </section>

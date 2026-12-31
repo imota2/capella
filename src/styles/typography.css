@@ -1,6 +1,6 @@
 /* =========================================================================
-   TYPOGRAPHY — CAPELLA Archival Institutional
-   Monumental editorial serif / Modern sans / Technical mono
+   TYPOGRAPHY — CAPELLA 2.0 / THE FORGOTTEN ARCHIVE
+   Editorial serif / Modern sans / Technical mono
    ========================================================================= */
 
 /* ---- Monumental display (hero wordmark) ---- */
@@ -8,7 +8,7 @@
   font-family: var(--font-display);
   font-size: var(--text-monumental);
   line-height: var(--leading-tight);
-  letter-spacing: var(--tracking-tight);
+  letter-spacing: var(--tracking-monumental);
   font-weight: 400;
   color: var(--aged-ivory);
   text-transform: uppercase;
@@ -25,16 +25,6 @@
   text-transform: uppercase;
 }
 
-/* ---- Section intro / lead ---- */
-.section-lead {
-  font-family: var(--font-display);
-  font-size: var(--text-xl);
-  line-height: var(--leading-editorial);
-  letter-spacing: -0.01em;
-  font-weight: 400;
-  color: var(--aged-ivory);
-}
-
 /* ---- Archival eyebrow / label ---- */
 .archival-label {
   font-family: var(--font-mono);
@@ -42,17 +32,7 @@
   line-height: 1.4;
   letter-spacing: var(--tracking-archival);
   text-transform: uppercase;
-  color: var(--body-ink-muted);
-}
-
-/* ---- Cyrillic inscription (institutional provenance) ---- */
-.cyrillic-inscription {
-  font-family: var(--font-display-cyrillic);
-  font-size: var(--text-xs);
-  line-height: 1.4;
-  letter-spacing: var(--tracking-cyrillic);
-  text-transform: uppercase;
-  color: var(--body-ink-faint);
+  color: var(--archival-gray);
 }
 
 /* ---- Document identifier (FILE_00X) ---- */
@@ -62,28 +42,28 @@
   line-height: 1.4;
   letter-spacing: var(--tracking-wide);
   text-transform: uppercase;
-  color: var(--body-ink-muted);
+  color: var(--aged-ivory);
 }
 
 /* ---- Body text ---- */
 .body-text {
   font-size: var(--text-base);
   line-height: var(--leading-relaxed);
-  color: var(--body-ink);
-  max-width: 42rem;
+  color: var(--aged-ivory);
+  max-width: 44rem;
 }
 
 .lead-text {
   font-size: var(--text-md);
   line-height: var(--leading-relaxed);
-  color: var(--body-ink);
-  max-width: 44rem;
+  color: var(--aged-ivory);
+  max-width: 48rem;
 }
 
 .small-text {
   font-size: var(--text-sm);
   line-height: var(--leading-normal);
-  color: var(--body-ink-muted);
+  color: var(--archival-gray);
 }
 
 /* ---- Meta / annotation ---- */
@@ -93,7 +73,7 @@
   line-height: 1.6;
   letter-spacing: var(--tracking-wide);
   text-transform: uppercase;
-  color: var(--body-ink-muted);
+  color: var(--archival-gray-dim);
 }
 
 .annotation {
@@ -102,7 +82,7 @@
   line-height: 1.5;
   letter-spacing: var(--tracking-wide);
   text-transform: uppercase;
-  color: var(--body-ink-faint);
+  color: var(--ivory-faint);
 }
 
 /* ---- Label (uppercase, small) ---- */
@@ -112,7 +92,7 @@
   line-height: 1.4;
   letter-spacing: var(--tracking-wide);
   text-transform: uppercase;
-  color: var(--body-ink-muted);
+  color: var(--archival-gray);
 }
 
 /* ---- Link text ---- */
@@ -122,5 +102,5 @@
   line-height: 1.4;
   letter-spacing: var(--tracking-wide);
   text-transform: uppercase;
-  color: var(--body-ink-muted);
+  color: var(--archival-gray);
 }

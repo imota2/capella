@@ -1,58 +1,55 @@
 :root {
   /* =========================================================================
-     PALETTE — CAPELLA Archival Institutional
-     Deep archival black / charcoal / aged ivory / muted burgundy / signal red
+     PALETTE — CAPELLA 2.0 / THE FORGOTTEN ARCHIVE
+     Abandoned Russian archival institution, rediscovered
      ========================================================================= */
 
-  /* Backgrounds */
-  --archival-black: #090909;
-  --charcoal: #151414;
-  --charcoal-elevated: #1b1919;
-  --charcoal-bright: #242121;
+  /* Backgrounds — deep archival black / charcoal */
+  --archival-black: #080808;
+  --charcoal: #111111;
+  --charcoal-elevated: #1a1a1a;
+  --charcoal-bright: #242424;
 
-  /* Foregrounds */
-  --aged-ivory: #c8b99b;
-  --ivory-dim: rgba(200, 185, 155, 0.62);
-  --ivory-faint: rgba(200, 185, 155, 0.10);
-  --ivory-weak: rgba(200, 185, 155, 0.04);
+  /* Foregrounds — aged ivory / archival gray */
+  --aged-ivory: #E8E2D6;
+  --ivory-dim: rgba(232, 226, 214, 0.55);
+  --ivory-faint: rgba(232, 226, 214, 0.10);
+  --ivory-weak: rgba(232, 226, 214, 0.04);
 
-  --body-ink: #d8d4ce;
-  --body-ink-muted: #a29c94;
-  --body-ink-faint: rgba(162, 156, 148, 0.45);
+  --archival-gray: #77736E;
+  --archival-gray-dim: rgba(119, 115, 110, 0.5);
 
-  /* Accents */
-  --muted-burgundy: #5d1a23;
-  --institutional-red: #8f171d;
-  --signal-red: #c02b33;
-  --signal-red-faint: rgba(192, 43, 51, 0.12);
+  /* Accents — muted burgundy / institutional red (accent only) */
+  --muted-burgundy: #54252D;
+  --burgundy-faint: rgba(84, 37, 45, 0.15);
+  --institutional-red: #8F252B;
+  --signal-red-faint: rgba(143, 37, 43, 0.10);
 
-  /* Borders & rules */
-  --rule-faint: rgba(200, 185, 155, 0.06);
-  --rule: rgba(200, 185, 155, 0.14);
-  --rule-strong: rgba(200, 185, 155, 0.30);
-  --rule-blood: rgba(143, 23, 29, 0.35);
+  /* Borders & rules — subtle archival lines */
+  --rule-faint: rgba(232, 226, 214, 0.06);
+  --rule: rgba(232, 226, 214, 0.14);
+  --rule-strong: rgba(232, 226, 214, 0.30);
+  --rule-burgundy: rgba(84, 37, 45, 0.35);
 
   /* =========================================================================
-     TYPOGRAPHY
-     Monumental editorial serif / Modern sans / Technical mono / Cyrillic
+     TYPOGRAPHY — Editorial serif / Modern sans / Technical mono
      ========================================================================= */
 
   --font-display: 'Cormorant Garamond Variable', 'Cormorant Garamond', serif;
-  --font-display-cyrillic: 'Cormorant Garamond Variable', serif;
   --font-body: 'Inter Variable', 'Inter', system-ui, -apple-system, sans-serif;
   --font-mono: 'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
 
   /* Type scale — dramatic hierarchy */
-  --text-tiny: clamp(0.6875rem, 0.65rem + 0.1vw, 0.75rem);       /* 11–12px micro annotations */
-  --text-xs: clamp(0.75rem, 0.7rem + 0.2vw, 0.875rem);            /* 12–14px labels */
-  --text-sm: clamp(0.9375rem, 0.88rem + 0.2vw, 1.125rem);         /* 15–18px small text */
-  --text-base: clamp(1rem, 0.94rem + 0.28vw, 1.25rem);            /* 16–20px body */
-  --text-md: clamp(1.125rem, 1rem + 0.4vw, 1.5rem);               /* 18–24px lead */
-  --text-lg: clamp(1.5rem, 1.2rem + 0.8vw, 2.25rem);              /* 24–36px subsection */
-  --text-xl: clamp(2rem, 1.5rem + 1.2vw, 3.5rem);                 /* 32–56px section intro */
-  --text-section: clamp(3rem, 2rem + 4vw, 6rem);                  /* 48–96px section titles */
-  --text-hero: clamp(4rem, 2.5rem + 8vw, 11rem);                  /* 64–176px hero wordmark */
-  --text-monumental: clamp(8rem, 4rem + 15vw, 26rem);             /* 128–416px monumental */
+  --text-tiny: clamp(0.6875rem, 0.65rem + 0.1vw, 0.75rem);
+  --text-xs: clamp(0.75rem, 0.7rem + 0.2vw, 0.875rem);
+  --text-sm: clamp(0.9375rem, 0.88rem + 0.2vw, 1.125rem);
+  --text-base: clamp(1rem, 0.94rem + 0.28vw, 1.25rem);
+  --text-md: clamp(1.125rem, 1rem + 0.4vw, 1.5rem);
+  --text-lg: clamp(1.5rem, 1.2rem + 0.8vw, 2.25rem);
+  --text-xl: clamp(2rem, 1.5rem + 1.2vw, 3.5rem);
+  --text-section: clamp(3rem, 2rem + 4vw, 6rem);
+  --text-hero: clamp(4rem, 2.5rem + 8vw, 11rem);
+  --text-monumental: clamp(8rem, 4rem + 15vw, 26rem);
 
   /* Line heights */
   --leading-tight: 1;
@@ -65,7 +62,7 @@
   --tracking-normal: 0;
   --tracking-wide: 0.12em;
   --tracking-archival: 0.28em;
-  --tracking-cyrillic: 0.45em;
+  --tracking-monumental: -0.04em;
 
   /* =========================================================================
      SPACING — deliberate, not uniform
@@ -90,8 +87,8 @@
   --max-width: 1360px;
   --header-height: 72px;
   --gutter: clamp(1rem, 4vw, 3rem);
-  --section-pad-top: clamp(4rem, 8vw, 8rem);
-  --section-pad-bottom: clamp(4rem, 8vw, 8rem);
+  --section-pad-top: clamp(4rem, 8vw, 9rem);
+  --section-pad-bottom: clamp(4rem, 8vw, 9rem);
   --section-gap: clamp(3rem, 6vw, 7rem);
 
   /* Radii & borders */
@@ -102,13 +99,14 @@
   --ease-in-out: cubic-bezier(0.4, 0, 0.2, 1);
   --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
   --ease-smooth: cubic-bezier(0.45, 0, 0.15, 1);
+  --ease-cinematic: cubic-bezier(0.23, 1, 0.32, 1);
   --transition-fast: 150ms var(--ease-out);
-  --transition: 300ms var(--ease-smooth);
-  --transition-slow: 600ms var(--ease-smooth);
-  --transition-slower: 900ms var(--ease-smooth);
+  --transition: 400ms var(--ease-smooth);
+  --transition-slow: 700ms var(--ease-cinematic);
+  --transition-slower: 1000ms var(--ease-cinematic);
 
   /* Focus */
-  --focus: #c8b99b;
+  --focus: #E8E2D6;
 
   @media (min-width: 768px) {
     :root {

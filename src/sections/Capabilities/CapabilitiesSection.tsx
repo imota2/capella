@@ -4,10 +4,15 @@ import styles from './CapabilitiesSection.module.css';
 
 export function CapabilitiesSection() {
   return (
-    <section id="capabilities" className={styles.section}>
-      <div className="container">
+    <section id="capabilities" className={styles.section} aria-label="Experiência — Capacidades técnicas">
+      <div className={`container ${styles.inner}`}>
+        <div className={styles.documentHeader}>
+          <span className={styles.archiveCode}>REG-01–08</span>
+          <span className={styles.classification}>REGISTRO PÚBLICO</span>
+        </div>
+
         <SectionHeading
-          code="TECHNICAL RECORD"
+          code="03 / EXPERIÊNCIA"
           title="Capacidades"
           description="Ferramentas, linguagens e ambientes registrados nos projetos."
         />
@@ -19,7 +24,7 @@ export function CapabilitiesSection() {
 
         <ol className={styles.ledger}>
           {CAPABILITY_CATEGORIES.map((category) => (
-            <li className={styles.category} key={category.title}>
+            <li className={styles.category} key={category.code}>
               <div className={styles.categoryHead}>
                 <span className={styles.code}>{category.code}</span>
                 <h3 className={styles.categoryTitle}>{category.title}</h3>

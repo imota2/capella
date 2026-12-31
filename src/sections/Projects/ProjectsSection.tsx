@@ -65,76 +65,101 @@ function ProjectEntry({ project, index, variant }: ProjectEntryProps) {
       </figure>
 
       <div className={styles.body}>
-        <div className={styles.mainColumn}>
-          <div className={styles.head}>
-            <FileTag code={project.id} status={project.status} />
-            {project.codename && (
-              <span className={`label ${styles.codename}`}>{project.codename}</span>
-            )}
+        <div className={styles.marginalia}>
+          <div className={styles.metaItem}>
+            <span className={styles.metaLabel}>Registro</span>
+            <span className={styles.metaValue}>{project.id}</span>
           </div>
-
-          <h3 className={styles.title}>{project.name}</h3>
-          <p className={styles.description}>{project.description}</p>
+          <div className={styles.metaItem}>
+            <span className={styles.metaLabel}>Classificação</span>
+            <span className={styles.metaValue}>REGISTRO PÚBLICO</span>
+          </div>
+          <div className={styles.metaItem}>
+            <span className={styles.metaLabel}>Status</span>
+            <span className={styles.metaValue}>{project.status}</span>
+          </div>
+          <div className={styles.metaItem}>
+            <span className={styles.metaLabel}>Origem</span>
+            <span className={styles.metaValue}>{project.origin}</span>
+          </div>
+          <div className={styles.metaItem}>
+            <span className={styles.metaLabel}>Tecnologias</span>
+            <span className={styles.metaValue}>{project.technologies.join(' · ')}</span>
+          </div>
         </div>
 
-        <div className={styles.sideColumn}>
-          <div className={styles.details}>
-            <div className={styles.detailGroup}>
-              <h4 className={`label ${styles.detailLabel}`}>Registro de função</h4>
-              <ul className={styles.features}>
-                {project.features.map((feature) => (
-                  <li key={feature}>{feature}</li>
-                ))}
-              </ul>
+        <div className={styles.folio}>
+          <div className={styles.mainColumn}>
+            <div className={styles.head}>
+              <FileTag code={project.id} status={project.status} />
+              {project.codename && (
+                <span className={`label ${styles.codename}`}>{project.codename}</span>
+              )}
             </div>
 
-            <div className={styles.detailGroup}>
-              <h4 className={`label ${styles.detailLabel}`}>Tecnologias</h4>
-              <ul className={styles.techTags}>
-                {project.technologies.map((tech) => (
-                  <li key={tech}>{tech}</li>
-                ))}
-              </ul>
-            </div>
+            <h3 className={styles.title}>{project.name}</h3>
+            <p className={styles.description}>{project.description}</p>
           </div>
 
-          <dl className={styles.meta}>
-            <div className={styles.metaItem}>
-              <dt className="label">Origem</dt>
-              <dd>{project.origin}</dd>
-            </div>
-            <div className={styles.metaItem}>
-              <dt className="label">Situação</dt>
-              <dd>{project.status}</dd>
-            </div>
-          </dl>
+          <div className={styles.sideColumn}>
+            <div className={styles.details}>
+              <div className={styles.detailGroup}>
+                <h4 className={`label ${styles.detailLabel}`}>Registro de função</h4>
+                <ul className={styles.features}>
+                  {project.features.map((feature) => (
+                    <li key={feature}>{feature}</li>
+                  ))}
+                </ul>
+              </div>
 
-          {hasLinks ? (
-            <div className={styles.links}>
-              {project.repository && (
-                <a
-                  href={project.repository}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className={styles.actionLink}
-                >
-                  Repositório
-                </a>
-              )}
-              {project.demo && (
-                <a
-                  href={project.demo}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className={styles.actionLink}
-                >
-                  Demonstração
-                </a>
-              )}
+              <div className={styles.detailGroup}>
+                <h4 className={`label ${styles.detailLabel}`}>Tecnologias</h4>
+                <ul className={styles.techTags}>
+                  {project.technologies.map((tech) => (
+                    <li key={tech}>{tech}</li>
+                  ))}
+                </ul>
+              </div>
             </div>
-          ) : (
-            <p className={`meta ${styles.access}`}>Acesso: registro local / links a confirmar</p>
-          )}
+
+            <dl className={styles.meta}>
+              <div className={styles.metaItem}>
+                <dt className="label">Origem</dt>
+                <dd>{project.origin}</dd>
+              </div>
+              <div className={styles.metaItem}>
+                <dt className="label">Situação</dt>
+                <dd>{project.status}</dd>
+              </div>
+            </dl>
+
+            {hasLinks ? (
+              <div className={styles.links}>
+                {project.repository && (
+                  <a
+                    href={project.repository}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className={styles.actionLink}
+                  >
+                    Repositório
+                  </a>
+                )}
+                {project.demo && (
+                  <a
+                    href={project.demo}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className={styles.actionLink}
+                  >
+                    Demonstração
+                  </a>
+                )}
+              </div>
+            ) : (
+              <p className={`meta ${styles.access}`}>Acesso: registro local / links a confirmar</p>
+            )}
+          </div>
         </div>
       </div>
     </article>
@@ -143,10 +168,15 @@ function ProjectEntry({ project, index, variant }: ProjectEntryProps) {
 
 export function ProjectsSection() {
   return (
-    <section id="projects" className={styles.section}>
-      <div className="container">
+    <section id="projects" className={styles.section} aria-label="Arquivo — Projetos recuperados">
+      <div className={`container ${styles.inner}`}>
+        <div className={styles.documentHeader}>
+          <span className={styles.archiveCode}>FILE_001–007</span>
+          <span className={styles.classification}>REGISTRO PÚBLICO</span>
+        </div>
+
         <SectionHeading
-          code="RECOVERED FILES"
+          code="02 / ARQUIVO"
           title="Projetos"
           description="Registros recuperados do trabalho em andamento e concluído."
         />

@@ -6,6 +6,14 @@ import styles from './SiteHeader.module.css';
 
 const SECTION_IDS = NAV_ITEMS.map((item) => item.id);
 
+const INDEX_LABELS: Record<string, string> = {
+  home: '00 / ENTRADA',
+  identity: '01 / PERFIL',
+  projects: '02 / ARQUIVO',
+  capabilities: '03 / EXPERIÊNCIA',
+  contact: '04 / CONTATO',
+};
+
 export function SiteHeader() {
   const [menuOpen, setMenuOpen] = useState(false);
   const activeId = useActiveSection(SECTION_IDS);
@@ -49,12 +57,12 @@ export function SiteHeader() {
 
       <header className={styles.header}>
         <div className={`container ${styles.inner}`}>
-          <a className={styles.brand} href="#home" aria-label="CAPELLA, ir para o início">
+          <a className={styles.brand} href="#home" aria-label="CAPELLA, ir para a entrada">
             <span className={styles.brandMark}>CAPELLA</span>
-            <span className={styles.brandSub}>THE LOST ARCHIVE</span>
+            <span className={styles.brandSub}>THE FORGOTTEN ARCHIVE</span>
           </a>
 
-          <nav className={styles.desktopNav} aria-label="Seções principais">
+          <nav className={styles.desktopNav} aria-label="Índice do arquivo">
             <ul className={styles.desktopList}>
               {NAV_ITEMS.map((item) => {
                 const isActive = item.id === activeId;
@@ -67,7 +75,8 @@ export function SiteHeader() {
                         .join(' ')}
                       aria-current={isActive ? 'location' : undefined}
                     >
-                      <span>{item.label}</span>
+                      <span className={styles.indexLabel}>{INDEX_LABELS[item.id]}</span>
+                      <span className={styles.sectionLabel}>{item.label}</span>
                     </a>
                   </li>
                 );
@@ -80,7 +89,7 @@ export function SiteHeader() {
               ref={menuButtonRef}
               type="button"
               className={styles.menuButton}
-              aria-label={menuOpen ? 'Fechar menu' : 'Abrir menu'}
+              aria-label={menuOpen ? 'Fechar índice' : 'Abrir índice'}
               aria-expanded={menuOpen}
               aria-controls="site-mobile-nav"
               onClick={() => setMenuOpen((value) => !value)}
@@ -89,7 +98,9 @@ export function SiteHeader() {
                 <span />
                 <span />
               </span>
-              <span className={styles.menuButtonText}>{menuOpen ? 'Fechar' : 'Índice'}</span>
+              <span className={styles.menuButtonText}>
+                {menuOpen ? 'Fechar índice' : 'Índice'}
+              </span>
             </button>
           </div>
         </div>

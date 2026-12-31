@@ -9,23 +9,56 @@ export function SiteFooter() {
   return (
     <footer className={styles.footer}>
       <div className={`container ${styles.inner}`}>
+        <div className={styles.documentBlock}>
+          <span className={styles.documentRef}>FILE_000 / CAPELLA</span>
+          <span className={styles.documentSeal}>АРХИВ</span>
+        </div>
+
+        <div className={styles.contactBlock}>
+          <h2 className={styles.contactTitle}>Última página</h2>
+          <p className={styles.contactSubtitle}>
+            Canais diretos para comunicação. Registro aberto.
+          </p>
+
+          <div className={styles.contactItems}>
+            {email && (
+              <div className={styles.contactItem}>
+                <span className={styles.contactLabel}>CORRESPONDÊNCIA</span>
+                <a href={email.href} className={styles.contactValue}>
+                  {email.value}
+                </a>
+              </div>
+            )}
+            {github && (
+              <div className={styles.contactItem}>
+                <span className={styles.contactLabel}>ARQUIVO PÚBLICO</span>
+                <a href={github.href} target="_blank" rel="noopener noreferrer" className={styles.contactValue}>
+                  {github.value}
+                </a>
+              </div>
+            )}
+            <div className={styles.contactItem}>
+              <span className={styles.contactLabel}>DIRETO</span>
+              <a href="https://wa.me/5513991956321" target="_blank" rel="noopener noreferrer" className={styles.contactValue}>
+                +55 13 99195-6321
+              </a>
+            </div>
+          </div>
+        </div>
+
         <div className={styles.colophon}>
-          <p className={styles.author}>
+          <p className={styles.colophonLine}>
             {profile.fullName} <span aria-hidden="true">·</span> © {year}
           </p>
-          <nav className={styles.links} aria-label="Contato final">
-            {github ? (
-              <a
-                className={styles.link}
-                href={github.href}
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                GitHub
-              </a>
-            ) : null}
-            {email ? <a className={styles.link} href={email.href}>Email</a> : null}
-          </nav>
+          <p className={styles.colophonPhrase}>
+            NOT ALL WHO WANDER ARE LOST.
+          </p>
+        </div>
+
+        <div className={styles.ruleBlock}>
+          <span className={styles.ruleMark}>—</span>
+          <span className={styles.archiveMark}>CAPELLA — THE FORGOTTEN ARCHIVE</span>
+          <span className={styles.ruleMark}>—</span>
         </div>
       </div>
     </footer>
