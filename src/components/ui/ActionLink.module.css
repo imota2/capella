@@ -13,29 +13,28 @@
   transition:
     color var(--transition),
     border-color var(--transition),
-    background-color var(--transition),
-    transform var(--transition);
+    background-color var(--transition);
   width: fit-content;
   max-width: 100%;
 }
 
 .link:hover {
-  transform: translateY(-1px);
+  color: var(--paper);
 }
 
 .link:active {
-  transform: translateY(0);
+  opacity: 0.7;
 }
 
 .primary {
   color: var(--paper);
-  border-color: rgba(143, 23, 29, 0.72);
-  background: rgba(143, 23, 29, 0.08);
+  border-color: rgba(192, 43, 51, 0.72);
+  background: rgba(192, 43, 51, 0.06);
 }
 
 .primary:hover {
-  background: rgba(143, 23, 29, 0.16);
-  border-color: var(--blood);
+  background: rgba(192, 43, 51, 0.12);
+  border-color: var(--signal);
 }
 
 .ghost {

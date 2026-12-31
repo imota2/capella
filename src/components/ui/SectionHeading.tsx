@@ -3,16 +3,14 @@ import styles from './SectionHeading.module.css';
 interface SectionHeadingProps {
   code: string;
   title: string;
-  cyrillic?: string;
   description?: string;
 }
 
-export function SectionHeading({ code, title, cyrillic, description }: SectionHeadingProps) {
+export function SectionHeading({ code, title, description }: SectionHeadingProps) {
   return (
     <header className={styles.header}>
       <div className={styles.eyebrow}>
         <p className="label">{code}</p>
-        {cyrillic ? <span className="cyrillic-accent">{cyrillic}</span> : null}
       </div>
 
       <h2 className={`display-section ${styles.title}`}>{title}</h2>

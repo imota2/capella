@@ -50,7 +50,7 @@
 }
 
 .title {
-  font-size: clamp(2.75rem, 15vw, 9rem);
+  font-size: clamp(2rem, 8vw, 4.5rem);
   line-height: 0.92;
   letter-spacing: -0.015em;
   overflow-wrap: break-word;
@@ -102,7 +102,7 @@
 }
 
 .emblem.emblem {
-  width: min(68vw, 280px);
+  width: min(55vw, 200px);
   max-width: 100%;
 }
 

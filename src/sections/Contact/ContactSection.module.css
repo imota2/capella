@@ -107,13 +107,12 @@
 .contactLink svg {
   flex-shrink: 0;
   color: var(--paper-dim);
-  transition: color var(--transition), transform var(--transition);
+  transition: color var(--transition);
 }
 
 .contactLink:hover svg,
 .contactLink:focus-visible svg {
   color: var(--paper);
-  transform: translate(2px, -2px);
 }
 
 .contactLink.contactLink:hover,

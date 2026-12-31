@@ -9,11 +9,6 @@ export function SiteFooter() {
   return (
     <footer className={styles.footer}>
       <div className={`container ${styles.inner}`}>
-        <p className={styles.phrase}>NOT ALL WHO WANDER ARE LOST.</p>
-        <p className={styles.transmission}>
-          FINAL TRANSMISSION <span className={styles.separator}>/</span> CAPELLA
-        </p>
-
         <div className={styles.colophon}>
           <p className={styles.author}>
             {profile.fullName} <span aria-hidden="true">·</span> © {year}

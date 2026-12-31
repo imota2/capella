@@ -16,7 +16,6 @@ export function ContactSection() {
         <SectionHeading
           code="EXTERNAL CONNECTION"
           title="Contato"
-          cyrillic="ВНЕШНЯЯ СВЯЗЬ"
           description="Canais diretos para comunicação."
         />
 

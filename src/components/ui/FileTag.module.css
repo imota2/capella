@@ -11,13 +11,6 @@
   color: var(--text-secondary);
 }
 
-.marker {
-  width: 0.4375rem;
-  height: 0.4375rem;
-  background: var(--blood);
-  flex-shrink: 0;
-}
-
 .code {
   color: var(--paper-dim);
   white-space: nowrap;

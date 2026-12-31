@@ -9,7 +9,6 @@ export function CapabilitiesSection() {
         <SectionHeading
           code="TECHNICAL RECORD"
           title="Capacidades"
-          cyrillic="ТЕХНИЧЕСКИЙ АРХИВ"
           description="Ferramentas, linguagens e ambientes registrados nos projetos."
         />
 
@@ -23,7 +22,6 @@ export function CapabilitiesSection() {
             <li className={styles.category} key={category.title}>
               <div className={styles.categoryHead}>
                 <h3 className={styles.categoryTitle}>{category.title}</h3>
-                <span className={`cyrillic-accent ${styles.cyrillic}`}>{category.cyrillic}</span>
               </div>
 
               <ul className={styles.items}>

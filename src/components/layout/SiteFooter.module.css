@@ -1,5 +1,5 @@
 .footer {
-  padding: clamp(3rem, 7vw, 5.5rem) 0 calc(var(--space-32) + env(safe-area-inset-bottom, 0px));
+  padding: clamp(2rem, 6vw, 5rem) 0 calc(var(--space-32) + env(safe-area-inset-bottom, 0px));
   border-top: 1px solid var(--line-faint);
   background: var(--background);
 }
@@ -9,29 +9,6 @@
   flex-direction: column;
   align-items: flex-start;
   gap: var(--space-16);
-}
-
-.phrase {
-  font-family: var(--font-display);
-  font-size: clamp(1.75rem, 6vw, 3.5rem);
-  font-weight: 400;
-  line-height: 1.05;
-  letter-spacing: -0.015em;
-  color: var(--paper);
-  text-transform: uppercase;
-  max-width: 18ch;
-}
-
-.transmission {
-  font-family: var(--font-mono);
-  font-size: var(--text-xs);
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: var(--text-secondary);
-}
-
-.separator {
-  color: var(--signal);
 }
 
 .colophon {
@@ -75,10 +52,6 @@
 }
 
 @media (min-width: 768px) {
-  .phrase {
-    max-width: none;
-  }
-
   .colophon {
     flex-direction: row;
     align-items: center;

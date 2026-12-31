@@ -29,7 +29,6 @@ export function IdentitySection() {
         <SectionHeading
           code="SUBJECT RECORD"
           title="Identidade"
-          cyrillic="ЛИЧНОЕ ДЕЛО"
           description="Registro documental do sujeito."
         />
 

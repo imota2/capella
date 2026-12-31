@@ -56,8 +56,8 @@
   /* Layout */
   --max-width: 1360px;
   --header-height: 68px;
-  --gutter: clamp(1.75rem, 5.5vw, 4.5rem);
-  --section-pad-y: clamp(5rem, 9vw, 9rem);
+  --gutter: clamp(1rem, 4vw, 3rem);
+  --section-pad-y: clamp(3rem, 6vw, 6rem);
 
   /* Radii & borders */
   --radius-sm: 2px;

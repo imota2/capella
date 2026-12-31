@@ -139,7 +139,6 @@ export function ProjectsSection() {
         <SectionHeading
           code="RECOVERED FILES"
           title="Projetos"
-          cyrillic="ВОССТАНОВЛЕННЫЕ ДЕЛА"
           description="Registros recuperados do trabalho em andamento e concluído."
         />
 
