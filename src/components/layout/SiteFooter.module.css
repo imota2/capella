@@ -1,7 +1,7 @@
 .footer {
   padding: clamp(4rem, 10vw, 12rem) 0 calc(var(--space-64) + env(safe-area-inset-bottom, 0px));
-  border-top: 1px solid var(--rule-faint);
-  background: var(--archival-black);
+  border-top: 1px solid var(--color-border);
+  background: var(--color-bg-primary);
 }
 
 .inner {
@@ -18,18 +18,18 @@
 
 .documentRef {
   font-family: var(--font-mono);
-  font-size: var(--text-xs);
+  font-size: var(--text-meta);
   letter-spacing: var(--tracking-wide);
   text-transform: uppercase;
-  color: var(--neutral-gray);
+  color: var(--color-text-muted);
 }
 
 .documentSeal {
   font-family: var(--font-display);
-  font-size: var(--text-xs);
+  font-size: var(--text-meta);
   line-height: 1;
-  letter-spacing: var(--tracking-monumental);
-  color: var(--muted-burgundy);
+  letter-spacing: var(--tracking-archival);
+  color: var(--color-red-deep);
   text-transform: uppercase;
 }
 
@@ -41,21 +41,21 @@
 
 .contactTitle {
   font-family: var(--font-display);
-  font-size: var(--text-monumental);
+  font-size: var(--text-display);
   line-height: var(--leading-tight);
-  letter-spacing: var(--tracking-monumental);
+  letter-spacing: var(--tracking-tight);
   font-weight: 400;
-  color: var(--aged-ivory);
+  color: var(--color-text-primary);
   text-transform: uppercase;
 }
 
 .contactSubtitle {
   font-family: var(--font-mono);
-  font-size: var(--text-xs);
+  font-size: var(--text-meta);
   line-height: 1.6;
   letter-spacing: var(--tracking-archival);
   text-transform: uppercase;
-  color: var(--neutral-gray-dim);
+  color: var(--color-text-muted);
   max-width: 40rem;
 }
 
@@ -73,20 +73,20 @@
 
 .contactLabel {
   font-family: var(--font-mono);
-  font-size: var(--text-tiny);
+  font-size: var(--text-meta);
   line-height: 1.4;
   letter-spacing: var(--tracking-archival);
   text-transform: uppercase;
-  color: var(--neutral-gray);
+  color: var(--color-text-muted);
   min-width: 14rem;
   flex-shrink: 0;
 }
 
 .contactValue {
   font-family: var(--font-display);
-  font-size: var(--text-lg);
+  font-size: var(--text-project);
   line-height: 1.2;
-  color: var(--aged-ivory);
+  color: var(--color-text-primary);
 }
 
 .colophon {
@@ -94,24 +94,24 @@
   flex-direction: column;
   gap: var(--space-16);
   padding-top: var(--space-32);
-  border-top: 1px solid var(--rule-faint);
+  border-top: 1px solid var(--color-border);
 }
 
 .colophonLine {
   font-family: var(--font-mono);
-  font-size: var(--text-xs);
+  font-size: var(--text-meta);
   letter-spacing: var(--tracking-wide);
   text-transform: uppercase;
-  color: var(--neutral-gray-dim);
+  color: var(--color-text-muted);
 }
 
 .colophonPhrase {
   font-family: var(--font-display);
-  font-size: var(--text-xl);
+  font-size: var(--text-section);
   line-height: var(--leading-tight);
   letter-spacing: var(--tracking-tight);
   font-weight: 400;
-  color: var(--aged-ivory);
+  color: var(--color-text-primary);
   text-transform: uppercase;
 }
 
@@ -120,7 +120,7 @@
   align-items: center;
   gap: var(--space-16);
   padding-top: var(--space-32);
-  border-top: 1px solid var(--rule-faint);
+  border-top: 1px solid var(--color-border);
   justify-content: center;
 }
 
@@ -129,16 +129,16 @@
   width: 100%;
   max-width: 6rem;
   height: 1px;
-  background: var(--rule);
+  background: var(--color-border);
   flex-shrink: 1;
 }
 
 .archiveMark {
   font-family: var(--font-mono);
-  font-size: var(--text-tiny);
+  font-size: var(--text-meta);
   letter-spacing: var(--tracking-archival);
   text-transform: uppercase;
-  color: var(--neutral-gray);
+  color: var(--color-text-muted);
   flex-shrink: 0;
 }
 
@@ -159,7 +159,7 @@
     align-items: baseline;
     padding-top: 0;
     border-top: none;
-    border-left: 1px solid var(--rule-faint);
+    border-left: 1px solid var(--color-border);
     padding-left: var(--space-32);
     margin-top: 0;
   }
@@ -167,7 +167,7 @@
   .ruleBlock {
     padding-top: 0;
     border-top: none;
-    border-left: 1px solid var(--rule-faint);
+    border-left: 1px solid var(--color-border);
     padding-left: var(--space-32);
     margin-top: 0;
     justify-content: flex-end;

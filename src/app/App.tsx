@@ -1,10 +1,10 @@
 import { SiteHeader } from '../components/layout/SiteHeader';
-import { SiteFooter } from '../components/layout/SiteFooter';
 import { HomeSection } from '../sections/Home/HomeSection';
-import { IdentitySection } from '../sections/Identity/IdentitySection';
-import { ProjectsSection } from '../sections/Projects/ProjectsSection';
+import { IndexSection } from '../sections/Index/IndexSection';
+import { ProfileSection } from '../sections/Profile/ProfileSection';
+import { ArchiveSection } from '../sections/Archive/ArchiveSection';
 import { CapabilitiesSection } from '../sections/Capabilities/CapabilitiesSection';
-import { ContactSection } from '../sections/Contact/ContactSection';
+import { LastPageSection } from '../sections/LastPage/LastPageSection';
 
 export function App() {
   return (
@@ -12,12 +12,12 @@ export function App() {
       <SiteHeader />
       <main id="main">
         <HomeSection />
-        <IdentitySection />
-        <ProjectsSection />
+        <IndexSection />
+        <ProfileSection />
+        <ArchiveSection />
         <CapabilitiesSection />
-        <ContactSection />
+        <LastPageSection />
       </main>
-      <SiteFooter />
     </>
   );
 }

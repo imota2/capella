@@ -2,10 +2,10 @@
   position: relative;
   display: flex;
   min-height: 100svh;
-  padding-top: calc(var(--header-height) + var(--space-40));
+  padding-top: 80px;
   padding-bottom: var(--space-64);
   overflow-x: clip;
-  background: var(--archival-black);
+  background: var(--color-bg-primary);
 }
 
 .grain {
@@ -35,7 +35,6 @@
   z-index: 1;
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
   gap: var(--space-96);
 }
 
@@ -43,41 +42,50 @@
   display: flex;
   align-items: baseline;
   gap: var(--space-16);
+  margin-bottom: var(--space-48);
 }
 
 .archiveCode {
   font-family: var(--font-mono);
-  font-size: var(--text-tiny);
+  font-size: var(--text-meta);
   line-height: 1.4;
   letter-spacing: var(--tracking-archival);
   text-transform: uppercase;
-  color: var(--ivory-faint);
+  color: var(--color-text-muted);
 }
 
 .classification {
   font-family: var(--font-mono);
-  font-size: var(--text-xs);
+  font-size: var(--text-meta);
   line-height: 1.4;
   letter-spacing: var(--tracking-archival);
   text-transform: uppercase;
-  color: var(--neutral-gray);
+  color: var(--color-red-institutional);
 }
 
-.wordmarkBlock {
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-24);
+.mainGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-rows: auto auto;
+  gap: var(--space-32);
+  min-width: 0;
+}
+
+.wordmarkCol {
+  grid-column: 1 / 2;
+  grid-row: 1 / 2;
   min-width: 0;
 }
 
 .title {
   font-family: var(--font-display);
-  font-size: var(--text-monumental);
+  font-size: var(--text-display);
   line-height: var(--leading-tight);
-  letter-spacing: var(--tracking-monumental);
+  letter-spacing: var(--tracking-tight);
   font-weight: 400;
-  color: var(--aged-ivory);
+  color: var(--color-text-primary);
   text-transform: uppercase;
+  margin-bottom: var(--space-16);
 }
 
 .rule {
@@ -92,53 +100,46 @@
   display: block;
   width: 6rem;
   height: 1px;
-  background: var(--muted-burgundy);
+  background: var(--color-red-institutional);
   flex-shrink: 1;
 }
 
-.subtitle {
-  font-family: var(--font-mono);
-  font-size: var(--text-xs);
-  line-height: 1.6;
-  letter-spacing: var(--tracking-archival);
-  text-transform: uppercase;
-  color: var(--ivory-dim);
-}
-
-.annotationBlock {
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-12);
-  max-width: 48rem;
+.annotationCol {
+  grid-column: 2 / 3;
+  grid-row: 1 / 2;
   min-width: 0;
+  align-self: end;
 }
 
 .annotation {
-  font-size: var(--text-md);
+  font-size: var(--text-body);
   line-height: var(--leading-relaxed);
-  color: var(--aged-ivory);
+  color: var(--color-text-primary);
+  margin-bottom: var(--space-12);
 }
 
 .annotationName {
-  color: var(--ivory-dim);
+  color: var(--color-paper);
   font-weight: 500;
 }
 
 .handleLine {
   font-family: var(--font-mono);
-  font-size: var(--text-xs);
+  font-size: var(--text-meta);
   line-height: 1.6;
   letter-spacing: var(--tracking-wide);
   text-transform: uppercase;
-  color: var(--neutral-gray-dim);
+  color: var(--color-text-muted);
 }
 
-.emblemBlock {
+.emblemCol {
+  grid-column: 3 / 4;
+  grid-row: 1 / 2;
+  min-width: 0;
   display: flex;
   flex-direction: column;
-  align-items: center;
+  align-items: flex-end;
   gap: var(--space-16);
-  min-width: 0;
 }
 
 .emblem {
@@ -148,36 +149,14 @@
   filter: grayscale(0.2) contrast(1.1);
 }
 
-.emblemCode {
+.emblemCaption {
   font-family: var(--font-mono);
-  font-size: var(--text-tiny);
+  font-size: var(--text-meta);
   line-height: 1.4;
   letter-spacing: var(--tracking-archival);
   text-transform: uppercase;
-  color: var(--neutral-gray);
-}
-
-.entryHint {
-  display: flex;
-  align-items: center;
-  gap: var(--space-8);
-  padding-top: var(--space-24);
-  border-top: 1px solid var(--rule-faint);
-  min-width: 0;
-}
-
-.entryMarker {
-  font-family: var(--font-mono);
-  font-size: var(--text-xs);
-  color: var(--institutional-red);
-}
-
-.entryText {
-  font-family: var(--font-mono);
-  font-size: var(--text-xs);
-  letter-spacing: var(--tracking-wide);
-  text-transform: uppercase;
-  color: var(--neutral-gray);
+  color: var(--color-text-muted);
+  text-align: right;
 }
 
 @keyframes fadeInWordmark {
@@ -227,10 +206,6 @@
   animation: fadeInWordmark 1200ms var(--ease-cinematic) both;
 }
 
-.subtitle {
-  animation: fadeInWordmark 1200ms var(--ease-cinematic) 300ms both;
-}
-
 .annotation {
   animation: fadeInAnnotation 1000ms var(--ease-cinematic) 600ms both;
 }
@@ -239,22 +214,22 @@
   animation: fadeInAnnotation 1000ms var(--ease-cinematic) 800ms both;
 }
 
-.emblemBlock {
+.emblem {
   animation: fadeInEmblem 1000ms var(--ease-cinematic) 400ms both;
-}
-
-.entryHint {
-  animation: pulseEntry 3000ms var(--ease-smooth) infinite 1200ms both;
 }
 
 @media (min-width: 768px) {
   .section {
-    padding-top: calc(var(--header-height) + var(--space-64));
+    padding-top: 80px;
     padding-bottom: var(--space-96);
   }
 
   .inner {
     gap: var(--space-128);
+  }
+
+  .mainGrid {
+    gap: var(--space-48);
   }
 
   .title {
@@ -264,71 +239,57 @@
   .annotation {
     font-size: var(--text-lg);
   }
-
-  .entryHint {
-    padding-top: var(--space-32);
-  }
 }
 
 @media (min-width: 1024px) {
   .section {
-    padding-top: calc(var(--header-height) + var(--space-80));
+    padding-top: 80px;
     padding-bottom: var(--space-128);
   }
 
-  .inner {
-    flex-direction: row;
+  .mainGrid {
+    gap: var(--space-64);
+  }
+
+  .title {
+    font-size: clamp(6rem, 12vw, 14rem);
+  }
+}
+
+@media (max-width: 1023px) {
+  .mainGrid {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto auto auto;
+  }
+
+  .wordmarkCol {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .annotationCol {
+    grid-column: 1;
+    grid-row: 2;
+    align-self: start;
+  }
+
+  .emblemCol {
+    grid-column: 1;
+    grid-row: 3;
     align-items: center;
-    gap: var(--space-128);
+    text-align: center;
   }
 
-  .documentHeader {
-    margin-bottom: 0;
-  }
-
-  .wordmarkBlock {
-    min-width: 0;
-    flex: 1;
-    max-width: 48rem;
-  }
-
-  .annotationBlock {
-    min-width: 0;
-    flex: 1;
-    max-width: 48rem;
-    margin-top: var(--space-32);
-  }
-
-  .emblemBlock {
-    flex: 1;
-    align-items: flex-end;
-    max-width: 40rem;
-  }
-
-  .emblem {
-    width: min(40vw, 300px);
-  }
-
-  .entryHint {
-    padding-top: 0;
-    border-top: none;
-    margin-top: var(--space-32);
-    border-left: 1px solid var(--rule-faint);
-    padding-left: var(--space-32);
+  .emblemCaption {
+    text-align: center;
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
   .title,
-  .subtitle,
   .annotation,
   .handleLine,
-  .emblemBlock,
-  .entryHint {
+  .emblem {
     animation: none;
-  }
-
-  .entryHint {
-    opacity: 1;
   }
 }

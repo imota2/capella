@@ -1,106 +1,101 @@
 /* =========================================================================
-   TYPOGRAPHY — CAPELLA 2.0 / THE FORGOTTEN ARCHIVE
-   Editorial serif / Modern sans / Technical mono
+   CAPELLA 2.0 — Typography system
+   Editorial serif / Modern sans / Monospaced archival
    ========================================================================= */
 
-/* ---- Monumental display (hero wordmark) ---- */
-.monumental {
+/* Display — monumental */
+.text-display {
   font-family: var(--font-display);
-  font-size: var(--text-monumental);
+  font-size: var(--text-display);
   line-height: var(--leading-tight);
-  letter-spacing: var(--tracking-monumental);
+  letter-spacing: var(--tracking-tight);
   font-weight: 400;
-  color: var(--aged-ivory);
+  color: var(--color-text-primary);
   text-transform: uppercase;
 }
 
-/* ---- Section titles ---- */
-.section-title {
+/* Section title */
+.text-section {
   font-family: var(--font-display);
   font-size: var(--text-section);
   line-height: var(--leading-tight);
   letter-spacing: var(--tracking-tight);
   font-weight: 400;
-  color: var(--aged-ivory);
+  color: var(--color-text-primary);
   text-transform: uppercase;
 }
 
-/* ---- Archival eyebrow / label ---- */
-.archival-label {
+/* Project title */
+.text-project {
+  font-family: var(--font-display);
+  font-size: var(--text-project);
+  line-height: var(--leading-tight);
+  font-weight: 400;
+  color: var(--color-text-primary);
+  text-transform: uppercase;
+}
+
+/* Section heading */
+.text-heading {
+  font-family: var(--font-serif);
+  font-size: var(--text-heading);
+  line-height: var(--leading-normal);
+  font-weight: 500;
+  color: var(--color-text-primary);
+}
+
+/* Body text */
+.text-body {
+  font-family: var(--font-sans);
+  font-size: var(--text-body);
+  line-height: var(--leading-relaxed);
+  color: var(--color-text-primary);
+}
+
+/* Supporting text */
+.text-support {
+  font-family: var(--font-sans);
+  font-size: var(--text-support);
+  line-height: var(--leading-normal);
+  color: var(--color-text-secondary);
+}
+
+/* Meta / annotation */
+.text-meta {
   font-family: var(--font-mono);
-  font-size: var(--text-tiny);
-  line-height: 1.4;
+  font-size: var(--text-meta);
+  line-height: 1.6;
   letter-spacing: var(--tracking-archival);
   text-transform: uppercase;
-  color: var(--neutral-gray);
+  color: var(--color-text-muted);
 }
 
-/* ---- Document identifier (FILE_00X) ---- */
-.document-id {
+/* Label */
+.text-label {
   font-family: var(--font-mono);
-  font-size: var(--text-xs);
+  font-size: var(--text-meta);
   line-height: 1.4;
   letter-spacing: var(--tracking-wide);
   text-transform: uppercase;
-  color: var(--aged-ivory);
+  color: var(--color-text-secondary);
 }
 
-/* ---- Body text ---- */
-.body-text {
-  font-size: var(--text-base);
-  line-height: var(--leading-relaxed);
-  color: var(--aged-ivory);
-  max-width: 44rem;
-}
-
-.lead-text {
-  font-size: var(--text-md);
-  line-height: var(--leading-relaxed);
-  color: var(--aged-ivory);
-  max-width: 48rem;
-}
-
-.small-text {
-  font-size: var(--text-sm);
-  line-height: var(--leading-normal);
-  color: var(--neutral-gray);
-}
-
-/* ---- Meta / annotation ---- */
-.meta {
+/* Link */
+.text-link {
   font-family: var(--font-mono);
-  font-size: var(--text-xs);
-  line-height: 1.6;
-  letter-spacing: var(--tracking-wide);
-  text-transform: uppercase;
-  color: var(--neutral-gray-dim);
-}
-
-.annotation {
-  font-family: var(--font-mono);
-  font-size: var(--text-tiny);
-  line-height: 1.5;
-  letter-spacing: var(--tracking-wide);
-  text-transform: uppercase;
-  color: var(--ivory-faint);
-}
-
-/* ---- Label (uppercase, small) ---- */
-.label {
-  font-family: var(--font-mono);
-  font-size: var(--text-xs);
+  font-size: var(--text-meta);
   line-height: 1.4;
   letter-spacing: var(--tracking-wide);
   text-transform: uppercase;
-  color: var(--neutral-gray);
+  color: var(--color-text-secondary);
 }
 
-/* ---- Link text ---- */
-.link-text {
+/* Archivist — small caps institutional */
+.text-archivist {
   font-family: var(--font-mono);
-  font-size: var(--text-xs);
-  line-height: 1.4;
-  letter-spacing: var(--tracking-wide);
+  font-size: var(--text-meta);
+  line-height: 1;
+  letter-spacing: var(--tracking-archival);
   text-transform: uppercase;
-  color: var(--neutral-gray);
+  color: var(--color-red-institutional);
 }
