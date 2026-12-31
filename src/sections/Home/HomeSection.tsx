@@ -16,40 +16,36 @@ export function HomeSection() {
           </span>
         </div>
 
-        <div className={styles.wordmarkBlock}>
-          <h1 className={`monumental ${styles.title}`}>CAPELLA</h1>
-          <div className={styles.rule}>
-            <span className={styles.ruleLeft} />
-            <span className={styles.ruleRight} />
+        <div className={styles.mainGrid}>
+          <div className={styles.wordmarkCol}>
+            <h1 className={styles.title}>CAPELLA</h1>
+            <div className={styles.rule}>
+              <span className={styles.ruleLeft} />
+              <span className={styles.ruleRight} />
+            </div>
           </div>
-          <p className={styles.subtitle}>THE FORGOTTEN ARCHIVE</p>
-        </div>
 
-        <div className={styles.annotationBlock}>
-          <p className={styles.annotation}>
-            Um arquivo digital pessoal. Projetos, identidade e capacidades técnicas de{' '}
-            <span className={styles.annotationName}>{profile.fullName}</span>.
-          </p>
-          <p className={styles.handleLine}>
-            {profile.handle} <span aria-hidden="true">/</span> {profile.role}
-          </p>
-        </div>
+          <div className={styles.annotationCol}>
+            <p className={styles.annotation}>
+              Um arquivo digital pessoal. Projetos, identidade e capacidades técnicas de{' '}
+              <span className={styles.annotationName}>{profile.fullName}</span>.
+            </p>
+            <p className={styles.handleLine}>
+              rmotkka <span aria-hidden="true">/</span> {profile.role}
+            </p>
+          </div>
 
-        <div className={styles.emblemBlock}>
-          <Emblem
-            size="md"
-            decorative={false}
-            className={styles.emblem}
-            loading="eager"
-            fetchPriority="high"
-            sizes="(min-width: 1024px) 240px, (min-width: 768px) 28vw, min(70vw, 220px)"
-          />
-          <span className={styles.emblemCode}>{profile.mark}</span>
-        </div>
-
-        <div className={styles.entryHint}>
-          <span className={styles.entryMarker}>▸</span>
-          <span className={styles.entryText}>Explorar o arquivo</span>
+          <div className={styles.emblemCol}>
+            <Emblem
+              size="md"
+              decorative={false}
+              className={styles.emblem}
+              loading="eager"
+              fetchPriority="high"
+              sizes="(min-width: 1024px) 240px, (min-width: 768px) 28vw, min(70vw, 220px)"
+            />
+            <span className={styles.emblemCaption}>{profile.mark}</span>
+          </div>
         </div>
       </div>
     </section>

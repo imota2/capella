@@ -4,10 +4,11 @@ import styles from './MobileMenu.module.css';
 
 const INDEX_LABELS: Record<string, { code: string; label: string }> = {
   home: { code: '00', label: 'ENTRADA' },
-  identity: { code: '01', label: 'PERFIL' },
-  projects: { code: '02', label: 'ARQUIVO' },
+  index: { code: '00', label: 'ÍNDICE' },
+  profile: { code: '01', label: 'PERFIL' },
+  archive: { code: '02', label: 'ARQUIVO' },
   capabilities: { code: '03', label: 'EXPERIÊNCIA' },
-  contact: { code: '04', label: 'ÚLTIMA PÁGINA' },
+  lastpage: { code: '04', label: 'ÚLTIMA PÁGINA' },
 };
 
 interface MobileMenuProps {
